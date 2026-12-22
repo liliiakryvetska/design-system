@@ -33,7 +33,8 @@ export const createButton = ({
   leftIcon,
   rightIcon,
   disabled = false,
-  loading = false
+  loading = false,
+  onclick
 } = {}) => {
   if (type === 'gray' && importance === 'filled') throw new Error('Gray button has no filled version')
 
@@ -49,6 +50,7 @@ export const createButton = ({
   if (leftIcon) button.append(icon(leftIcon, 'ss-button__icon ss-button__icon--start'))
   button.append(text)
   if (rightIcon) button.append(icon(rightIcon, 'ss-button__icon ss-button__icon--end'))
+  if (onclick) button.addEventListener('click', onclick)
   if (loading) setButtonLoading(button, true)
 
   return button

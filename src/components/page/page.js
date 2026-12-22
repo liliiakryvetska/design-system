@@ -53,7 +53,7 @@ export const createUsageCard = ({ title = 'AI analyses', used = 0, total = 20, p
       'ss-usage-card__row',
       {},
       h('p', 'ss-usage-card__title', {}, title),
-      plan && createBadge({ label: plan, theme: 'yellow', style: 'outlined' }),
+      plan && createBadge({ theme: 'yellow', style: 'outlined', ...(typeof plan === 'string' ? { label: plan } : plan) }),
       h('span', 'ss-usage-card__value', {}, `${used} of ${total}`)
     ),
     createProgress({ value: Math.round((used / total) * 100), label: title }),

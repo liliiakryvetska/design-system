@@ -4,7 +4,7 @@ import { createBadge } from '../badge/badge.js'
 import { createButton } from '../button/button.js'
 import { createIconButton } from '../icon-button/icon-button.js'
 
-export const createObjectRow = ({ name, meta, icon = 'cube', badge, action } = {}) =>
+export const createObjectRow = ({ name, meta, icon = 'cube', badge, action, onOpen } = {}) =>
   h(
     'div',
     'ss-object-row',
@@ -14,7 +14,7 @@ export const createObjectRow = ({ name, meta, icon = 'cube', badge, action } = {
       'div',
       'ss-object-row__text',
       {},
-      h('p', 'ss-object-row__name', {}, name),
+      h('p', 'ss-object-row__name', {}, onOpen ? coverLink(name, { onOpen }) : name),
       (badge || meta) &&
         h('div', 'ss-object-row__meta-row', {}, badge && createBadge(badge), meta && h('span', 'ss-object-row__meta', {}, meta))
     ),

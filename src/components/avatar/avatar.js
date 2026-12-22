@@ -8,9 +8,10 @@ const initialsOf = (name) =>
     .map((word) => word[0])
     .slice(0, 2)
     .join('')
+    .toUpperCase()
 
-export const createAvatar = ({ name = '', src, size = 40 } = {}) => {
+export const createAvatar = ({ name = '', src, initials, size = 40 } = {}) => {
   if (src) return h('span', `ss-avatar ss-avatar--${size}`, {}, h('img', 'ss-avatar__image', { src, alt: name }))
   if (!name) return h('span', `ss-avatar ss-avatar--${size} ss-avatar--empty`, { role: 'img', 'aria-label': 'No person' })
-  return h('span', `ss-avatar ss-avatar--${size}`, { role: 'img', 'aria-label': name }, initialsOf(name))
+  return h('span', `ss-avatar ss-avatar--${size}`, { role: 'img', 'aria-label': name }, initials ?? initialsOf(name))
 }

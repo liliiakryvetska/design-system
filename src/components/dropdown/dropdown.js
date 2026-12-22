@@ -92,21 +92,40 @@ export const createDropdown = ({ usage = 'buttons', items = [], label } = {}) =>
   return menu
 }
 
-export const attachDropdown = (trigger, menu) => {
+export const attachDropdown = (trigger, menu, { align = 'start', floating = false } = {}) => {
   const inputs = menu.classList.contains('ss-dropdown--inputs')
-  const anchor = h('div', `ss-dropdown-anchor${inputs ? ' ss-dropdown-anchor--inputs' : ''}`, {}, trigger, menu)
+  menu.id ||= uniqueId('ss-dropdown')
+  const anchor = h(
+    'div',
+    `ss-dropdown-anchor${inputs ? ' ss-dropdown-anchor--inputs' : ''}${align === 'end' ? ' ss-dropdown-anchor--end' : ''}`,
+    {},
+    trigger,
+    menu
+  )
   const control = trigger.matches('button') ? trigger : trigger.querySelector('input, button') ?? trigger
   const outside = (event) => {
     if (!anchor.contains(event.target)) toggle(false)
   }
+  const close = () => toggle(false)
+  const place = () => {
+    const box = trigger.getBoundingClientRect()
+    const below = box.bottom + menu.offsetHeight + 8 <= innerHeight
+    menu.style.position = 'fixed'
+    menu.style.left = `${align === 'end' ? box.right - menu.offsetWidth : box.left}px`
+    menu.style.top = `${below ? box.bottom + 4 : box.top - menu.offsetHeight - 4}px`
+  }
   const toggle = (open) => {
     menu.hidden = !open
+    if (floating) {
+      if (open) place()
+      window[open ? 'addEventListener' : 'removeEventListener']('scroll', close, true)
+    }
     control.setAttribute('aria-expanded', String(open))
     document[open ? 'addEventListener' : 'removeEventListener']('mousedown', outside)
   }
 
   if (control.matches('input')) control.setAttribute('role', 'combobox')
-  control.setAttribute('aria-haspopup', 'menu')
+  control.setAttribute('aria-haspopup', menu.getAttribute('role') === 'menu' ? 'menu' : 'dialog')
   control.setAttribute('aria-controls', menu.id)
   toggle(false)
 

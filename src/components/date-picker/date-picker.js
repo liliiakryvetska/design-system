@@ -73,6 +73,12 @@ export const createDatePicker = ({
     onChange?.(range ? { start: state.start, end: state.end } : state.value)
   }
 
+  const selectRange = (from, to) => {
+    Object.assign(state, { start: from, end: to })
+    show(to)
+    onChange?.({ start: from, end: to })
+  }
+
   const show = (date, focus = false) => {
     state.focus = date
     state.month = new Date(date.getFullYear(), date.getMonth(), 1)
@@ -134,7 +140,7 @@ export const createDatePicker = ({
       )
     )
     if (quickDates) {
-      const shortcuts = { Today: 0, Tomorrow: 1, 'Next week': 7 }
+      const shortcuts = range ? { Today: 0, 'Last 7 days': -6, 'Last 30 days': -29 } : { Today: 0, Tomorrow: 1, 'Next week': 7 }
       root.append(
         h(
           'div',
@@ -142,7 +148,7 @@ export const createDatePicker = ({
           {},
           ...Object.entries(shortcuts).map(([label, shift]) => {
             const button = createButton({ label, importance: 'outlined', size: 'xs' })
-            button.addEventListener('click', () => select(day(today, shift)))
+            button.addEventListener('click', () => (range ? selectRange(day(today, shift), day(today)) : select(day(today, shift))))
             return button
           })
         )

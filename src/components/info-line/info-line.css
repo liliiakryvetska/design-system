@@ -58,6 +58,10 @@
   gap: var(--ss-spacing-1-5);
 }
 
+.ss-info-line__title:only-child {
+  flex: 1;
+}
+
 .ss-info-line--vertical .ss-info-line__title {
   flex: none;
 }

@@ -15,6 +15,7 @@ export const createDropzone = ({
   button = 'Browse files',
   accept,
   multiple = true,
+  onBrowse,
   onFiles
 } = {}) => {
   const picker = h('input', '', { type: 'file', accept, multiple, hidden: true })
@@ -22,17 +23,17 @@ export const createDropzone = ({
   const zone = h(
     'div',
     'ss-dropzone',
-    browse ? {} : { role: 'button', tabindex: 0 },
+    browse ? { 'data-clickable': Boolean(onBrowse) } : { role: 'button', tabindex: 0 },
     svg(icon, 'ss-dropzone__icon'),
     h('p', 'ss-dropzone__title', {}, title),
     helper && h('p', 'ss-dropzone__helper', {}, helper),
     browse,
     picker
   )
-  const open = () => picker.click()
+  const open = () => (onBrowse ? onBrowse() : picker.click())
   const send = (files) => files.length && onFiles?.([...files])
 
-  if (browse) browse.addEventListener('click', open)
+  if (browse) (onBrowse ? zone : browse).addEventListener('click', open)
   else {
     zone.addEventListener('click', (event) => event.target !== picker && open())
     zone.addEventListener('keydown', (event) => {
@@ -79,7 +80,8 @@ export const createFileRow = ({
   button,
   onShare,
   onMenu,
-  onCancel
+  onCancel,
+  actions = []
 } = {}) => {
   const small = { type: 'gray', importance: 'text', size: 'xs' }
   const list = issues.length > 0 && h('div', 'ss-file__issues', {}, ...issues)
@@ -123,6 +125,7 @@ export const createFileRow = ({
       issues.length > 0 && createBadge({ label: `${issues.length} ${issues.length === 1 ? 'issue' : 'issues'}`, theme: 'red', style: 'outlined' }),
       button && createButton({ type: 'gray', importance: 'outlined', size: 'sm', ...button }),
       onShare && createIconButton({ ...small, icon: 'share', label: 'Share', onclick: onShare }),
+      ...actions.map((action) => createIconButton({ ...small, ...action })),
       status === 'uploading'
         ? onCancel && createIconButton({ ...small, icon: 'x-mark', label: 'Cancel upload', onclick: onCancel })
         : onMenu && createIconButton({ ...small, icon: 'ellipsis-horizontal', label: 'More actions', onclick: onMenu }),

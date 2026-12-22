@@ -494,3 +494,23 @@
   flex: none;
   padding: 0 var(--ss-spacing-4) var(--ss-spacing-4);
 }
+
+.ss-ask-ai__open {
+  display: flex;
+  flex: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--ss-corner-radius-sm);
+  background: none;
+  cursor: pointer;
+}
+
+.ss-ask-ai__open:hover .ss-field__icon {
+  color: var(--ss-icon-brand);
+}
+
+.ss-ask-ai__open:focus-visible {
+  outline: 2px solid transparent;
+  box-shadow: var(--ss-ring-focus);
+}

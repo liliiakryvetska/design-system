@@ -32,7 +32,7 @@ export const createInfoLine = ({
   field = {}
 } = {}) => {
   const content = {
-    read: () => [badge && createBadge({ label: badge }), value && h('span', 'ss-info-line__text', {}, value), copy && copyButton(value)],
+    read: () => [badge && createBadge(typeof badge === 'string' ? { label: badge } : badge), value && h('span', 'ss-info-line__text', {}, value), copy && copyButton(value)],
     edit: () => [createTextField({ size: 'small', 'aria-label': title, value, ...field })],
     empty: () => [h('span', 'ss-info-line__empty', { role: 'img', 'aria-label': 'No value' })]
   }[type]()
@@ -42,6 +42,6 @@ export const createInfoLine = ({
     `ss-info-line ss-info-line--${alignment} ss-info-line--${type}`,
     {},
     h('div', 'ss-info-line__title', {}, icon && svg(icon, 'ss-info-line__icon'), h('span', '', {}, title)),
-    h('div', 'ss-info-line__value', {}, ...content)
+    content.some(Boolean) && h('div', 'ss-info-line__value', {}, ...content)
   )
 }

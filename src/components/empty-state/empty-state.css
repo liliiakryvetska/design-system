@@ -6,6 +6,7 @@
   box-sizing: border-box;
   width: 100%;
   max-width: 400px;
+  margin-inline: auto;
   padding: var(--ss-spacing-6);
   font-family: var(--ss-font-family);
 }
@@ -68,4 +69,8 @@
   gap: var(--ss-spacing-1);
   min-width: 0;
   text-align: start;
+}
+
+.ss-empty-state--wide {
+  max-width: none;
 }

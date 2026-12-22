@@ -1,10 +1,10 @@
 import { h } from '../../utils/dom.js'
 import { createMascot } from '../mascot/mascot.js'
 
-export const createEmptyState = ({ title = 'No applications yet', description, actions = [], compact = false, mascot = 'empty' } = {}) =>
+export const createEmptyState = ({ title = 'No applications yet', description, actions = [], compact = false, wide = false, mascot = 'empty' } = {}) =>
   h(
     'div',
-    `ss-empty-state${compact ? ' ss-empty-state--compact' : ''}`,
+    `ss-empty-state${compact ? ' ss-empty-state--compact' : ''}${wide ? ' ss-empty-state--wide' : ''}`,
     {},
     h(
       'div',

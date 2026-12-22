@@ -12,7 +12,9 @@
   "scripts": {
     "tokens": "node scripts/build-tokens.mjs",
     "storybook": "npm run tokens && storybook dev -p 6006 --no-open",
-    "build": "npm run tokens && storybook build"
+    "build": "npm run tokens && storybook build",
+    "prototype": "npm run tokens && vite prototype --port 4300 --strictPort",
+    "prototype:build": "npm run tokens && vite build prototype"
   },
   "dependencies": {
     "@fontsource-variable/ibm-plex-sans": "^5.3.1"

@@ -20,7 +20,7 @@ export const createSuggestions = ({ title = 'Suggestions', items = [], onSelect 
     ...items.map((text) => createSuggestion({ text, onSelect }))
   )
 
-export const createAskAi = ({ placeholder = 'Ask anything about your materials', suggestions = [], onAsk } = {}) => {
+export const createAskAi = ({ placeholder = 'Ask anything about your materials', suggestions = [], onAsk, onOpen } = {}) => {
   const ask = (text) => {
     if (!text.trim()) return
     panel.hidden = true
@@ -35,6 +35,12 @@ export const createAskAi = ({ placeholder = 'Ask anything about your materials',
     onkeydown: (event) => event.key === 'Enter' && ask(event.target.value)
   })
   const input = field.querySelector('input')
+  if (onOpen) {
+    const chatIcon = field.querySelector('.ss-field__icon')
+    const button = h('button', 'ss-ask-ai__open', { type: 'button', 'aria-label': 'Open chat', onclick: () => onOpen() })
+    chatIcon.replaceWith(button)
+    button.append(chatIcon)
+  }
   const panel = createSuggestions({ items: suggestions, onSelect: ask })
   panel.hidden = true
   const root = h('div', 'ss-ask-ai', {}, field, panel)
@@ -275,6 +281,7 @@ export const createChat = ({
   value,
   emptyTitle = 'Ask me about your materials',
   emptyDescription = 'I check your files against the standards and show where each answer comes from.',
+  onContextRemove,
   onSend,
   onStop,
   onNew,
@@ -326,6 +333,7 @@ export const createChat = ({
           value,
           generating,
           placeholder: isEmpty ? undefined : 'Ask a follow-up question',
+          onContextRemove,
           onSend,
           onStop
         })

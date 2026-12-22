@@ -15,7 +15,7 @@ export const createAlertIcon = ({ severity = 'info', large = false } = {}) =>
   h('span', `ss-alert-icon${large ? ' ss-alert-icon--large' : ''}`, { 'data-severity': severity }, svg(icons[severity]))
 
 export const createAlert = ({ severity = 'info', title, description, action, onAction, closable = true, onClose } = {}) => {
-  const button = action && createButton({ label: action, type: 'gray', importance: 'text', size: 'xs' })
+  const button = action && createButton({ type: 'gray', importance: 'text', size: 'xs', ...(typeof action === 'string' ? { label: action } : action) })
   if (button) button.addEventListener('click', () => onAction?.())
 
   const alert = h(

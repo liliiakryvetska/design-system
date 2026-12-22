@@ -52,8 +52,10 @@ const cellContent = {
     return [button, badge && createBadge({ label: badge }), cellText(text)]
   },
   progress: ({ value }) => [createProgress({ value }), cellText(`${value}%`)],
-  actions: ({ actions = [] }) =>
-    actions.map((action) => createIconButton({ type: 'gray', importance: 'text', size: 'xs', ...action })),
+  actions: ({ actions = [], nodes = [] }) => [
+    ...actions.map((action) => createIconButton({ type: 'gray', importance: 'text', size: 'xs', ...action })),
+    ...nodes
+  ],
   empty: () => [h('span', 'ss-cell__empty', { role: 'img', 'aria-label': 'No value' })]
 }
 
@@ -79,7 +81,7 @@ const pagesToShow = (page, pages) => {
   return [...new Set(shown)].filter((number) => number >= 1 && number <= pages).sort((a, b) => a - b)
 }
 
-export const createPagination = ({ page = 1, perPage = 10, total = 0, pages = Math.ceil(total / perPage), onChange } = {}) => {
+export const createPagination = ({ page = 1, perPage = 10, total = 0, pages = Math.ceil(total / perPage), noun = 'results', compact = false, onChange } = {}) => {
   const go = (number) => () => onChange?.(number)
   const step = (icon, label, number) =>
     createIconButton({
@@ -108,6 +110,9 @@ export const createPagination = ({ page = 1, perPage = 10, total = 0, pages = Ma
   })
   const strong = (value) => h('strong', '', {}, String(value))
 
+  if (compact)
+    return h('div', 'ss-pagination ss-pagination--compact', {}, h('p', 'ss-pagination__range', {}, `Showing ${total} of ${total} ${noun}`))
+
   return h(
     'nav',
     'ss-pagination',
@@ -122,7 +127,7 @@ export const createPagination = ({ page = 1, perPage = 10, total = 0, pages = Ma
       strong(Math.min(page * perPage, total)),
       ' of ',
       strong(total),
-      ' results'
+      ` ${noun}`
     ),
     h(
       'div',
@@ -150,11 +155,16 @@ export const createHeaderRow = (columns) =>
     )
   )
 
-export const createRow = ({ cells = [], selected = false } = {}) =>
+export const createRow = ({ cells = [], selected = false, onOpen } = {}) =>
   h(
     'tr',
-    'ss-table__row',
-    { 'aria-selected': selected ? 'true' : undefined },
+    `ss-table__row${onOpen ? ' ss-table__row--clickable' : ''}`,
+    {
+      'aria-selected': selected ? 'true' : undefined,
+      tabindex: onOpen ? 0 : undefined,
+      onclick: onOpen && ((event) => !event.target.closest('button, a, input, .ss-dropdown') && onOpen()),
+      onkeydown: onOpen && ((event) => event.key === 'Enter' && event.target === event.currentTarget && onOpen())
+    },
     ...cells.map((cell) => h('td', '', {}, createCell(typeof cell === 'string' ? { text: cell } : cell)))
   )
 

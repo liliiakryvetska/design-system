@@ -160,6 +160,10 @@
   min-width: 0;
 }
 
+.ss-communication__text:not(:has(.ss-communication__title)) {
+  align-self: center;
+}
+
 .ss-communication__title {
   margin: 0;
   color: var(--ss-text-primary);

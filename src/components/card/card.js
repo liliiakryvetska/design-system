@@ -6,7 +6,7 @@ import { createMascot } from '../mascot/mascot.js'
 import { createDotPattern } from '../pattern/pattern.js'
 
 export const createCard = ({ title, description, action, onAction, content = [], flush = false } = {}) => {
-  const button = action && createButton({ label: action, type: 'gray', importance: 'text', size: 'sm' })
+  const button = action && createButton({ type: 'gray', importance: 'text', size: 'sm', ...(typeof action === 'string' ? { label: action } : action) })
   if (button) button.addEventListener('click', () => onAction?.())
   return h(
     'section',

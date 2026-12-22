@@ -1,3 +1,4 @@
+import { coverLink } from '../../utils/cover-link.js'
 import { h, icon as svg } from '../../utils/dom.js'
 import { createBadge } from '../badge/badge.js'
 import { createButton } from '../button/button.js'
@@ -13,7 +14,7 @@ const taskIcons = {
 }
 export const taskTypes = Object.keys(taskIcons)
 
-export const createRequirement = ({ clause, name, state = 'not-passed', badges = [], onShowInFile, onAskAi, onToggle } = {}) => {
+export const createRequirement = ({ clause, name, state = 'not-passed', badges = [], onShowInFile, onAskAi, onToggle, onOpen } = {}) => {
   let current = state
   const clickable = state === 'not-passed' || state === 'done'
   const check = h(
@@ -25,7 +26,7 @@ export const createRequirement = ({ clause, name, state = 'not-passed', badges =
     svg('check')
   )
   const showInFile =
-    onShowInFile && state !== 'locked' && createButton({ label: 'Show in file', type: 'gray', importance: 'outlined', size: 'sm' })
+    onShowInFile && state !== 'locked' && createButton({ label: 'Show in file', rightIcon: 'arrow-up-right', type: 'gray', importance: 'outlined', size: 'sm' })
   if (showInFile) showInFile.addEventListener('click', onShowInFile)
   const actions = [
     showInFile,
@@ -43,7 +44,7 @@ export const createRequirement = ({ clause, name, state = 'not-passed', badges =
 
   const card = h(
     'article',
-    `ss-requirement ss-requirement--${state}`,
+    `ss-requirement ss-requirement--${state}${onOpen ? ' ss-requirement--clickable' : ''}`,
     {},
     state === 'passed' ? svg('solid/check-circle', 'ss-requirement__passed') : check,
     h(
@@ -55,7 +56,7 @@ export const createRequirement = ({ clause, name, state = 'not-passed', badges =
         'ss-requirement__title',
         {},
         h('span', 'ss-requirement__clause', {}, clause),
-        h('span', 'ss-requirement__name', {}, name)
+        h('span', 'ss-requirement__name', {}, onOpen ? coverLink(name, { onOpen }) : name)
       ),
       badges.length > 0 && h('div', 'ss-requirement__meta', {}, ...badges.map((badge) => createBadge({ style: 'outlined', ...badge })))
     ),

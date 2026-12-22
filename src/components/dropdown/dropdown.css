@@ -163,7 +163,7 @@
   display: block;
 }
 
-.ss-dropdown-anchor > .ss-dropdown {
+.ss-dropdown-anchor > :is(.ss-dropdown, .ss-date-picker) {
   position: absolute;
   z-index: 20;
   top: calc(100% + var(--ss-spacing-1));
@@ -175,6 +175,11 @@
   top: 100%;
 }
 
-.ss-dropdown-anchor > .ss-dropdown[hidden] {
+.ss-dropdown-anchor--end > :is(.ss-dropdown, .ss-date-picker) {
+  right: 0;
+  left: auto;
+}
+
+.ss-dropdown-anchor > :is(.ss-dropdown, .ss-date-picker)[hidden] {
   display: none;
 }

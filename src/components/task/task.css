@@ -12,6 +12,19 @@
   font-family: var(--ss-font-family);
 }
 
+.ss-requirement--clickable {
+  position: relative;
+}
+
+.ss-requirement--clickable:not(.ss-requirement--done):hover {
+  border-color: var(--ss-border-hover);
+}
+
+.ss-requirement--clickable :is(.ss-requirement__check, .ss-requirement__actions) {
+  position: relative;
+  z-index: 1;
+}
+
 .ss-requirement--done {
   background-color: var(--ss-surface-default-subdued);
 }

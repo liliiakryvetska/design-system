@@ -14,7 +14,7 @@
   transition: background-color 120ms ease, border-color 120ms ease;
 }
 
-.ss-dropzone[role='button'] {
+.ss-dropzone:is([role='button'], [data-clickable]) {
   cursor: pointer;
 }
 
@@ -92,7 +92,7 @@
 
 .ss-file__text {
   display: flex;
-  flex: 1 1 200px;
+  flex: 1 1 150px;
   flex-direction: column;
   gap: var(--ss-spacing-1);
   min-width: 0;
