@@ -59,7 +59,7 @@ Screens import the components from `src`, so a change in the design system chang
 - Sign-in accepts only the prefilled password. Any other password shows the error state.
 - Card `4000 0000 0000 0002` is declined. Code `000000` or an incomplete code is wrong.
 - Downloads only show a toast.
-- Data lives in the browser. "Reset" in the prototype menu returns the sample data.
+- Data lives in the browser. "Reset the demo" in the prototype menu returns the sample data.
 
 ### Decided without a drawing
 
