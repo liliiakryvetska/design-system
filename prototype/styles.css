@@ -313,6 +313,16 @@ body:has(.ss-page) .ss-toast-region {
   }
 }
 
+@media (max-width: 600px) {
+  .pt-row:has(> .ss-stat-card) {
+    flex-wrap: wrap;
+  }
+
+  .pt-row > .ss-stat-card {
+    flex: 1 1 40%;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .pt-skeleton {
     animation: none;
@@ -419,10 +429,15 @@ body:has(.ss-page) .ss-toast-region {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: var(--ss-spacing-10) var(--ss-spacing-4);
+  padding: calc(var(--ss-spacing-10) + var(--ss-spacing-2)) var(--ss-spacing-4);
   border: var(--ss-border-width-1) solid var(--ss-border-subtle);
   border-radius: var(--ss-corner-radius-lg);
   background-color: var(--ss-surface-default-base);
+}
+
+.pt-empty--tall {
+  box-sizing: border-box;
+  min-height: calc(100vh - 288px);
 }
 
 .pt-benefits {

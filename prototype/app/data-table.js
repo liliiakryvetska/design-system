@@ -73,7 +73,7 @@ export const dataTable = ({ name, title, searchLabel, filters = [], date, items,
         }. Try another search or remove some filters.`,
         actions: [createButton({ label: 'Clear all filters', leftIcon: 'x-mark', size: 'sm', onclick: clear })]
       })
-    return h('div', `pt-empty${tall ? ' pt-empty--tall' : ''}`, {}, node)
+    return h('div', `pt-empty${tall && !filtered.length ? ' pt-empty--tall' : ''}`, {}, node)
   }
 
   const show = () => {

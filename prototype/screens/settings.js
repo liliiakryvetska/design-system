@@ -139,7 +139,7 @@ const adjustPhoto = (onSave) => {
 
 const changePassword = () => {
   const current = passwordInput({ size: 'middle', label: 'Current password', value: 'demo-password' })
-  const next = passwordInput({ size: 'middle', label: 'New password', helper: 'At least 8 characters and 1 number.' })
+  const next = passwordInput({ size: 'middle', label: 'New password', helper: 'At least 10 characters, with a number or a symbol.' })
   const again = passwordInput({ size: 'middle', label: 'Repeat new password' })
   modal({
     title: 'Change password',
@@ -151,7 +151,7 @@ const changePassword = () => {
         onclick: (button, dialog) => {
           const value = valueOf(next)
           if (!valueOf(current)) return setError(current, 'Enter your current password.')
-          if (value.length < 8 || !/\d/.test(value)) return setError(next, 'Use at least 8 characters and 1 number.')
+          if (value.length < 10 || !/[^a-z]/i.test(value)) return setError(next, 'Use at least 10 characters, with a number or a symbol.')
           if (value !== valueOf(again)) return setError(again, "The passwords don't match.")
           busy(button, () => {
             dialog.close()
@@ -746,7 +746,7 @@ const plans = [
   ['Enterprise', 'Custom price', ['Custom AI quotas', 'Several plants', 'Single sign-on']]
 ]
 
-const payForPro = () => {
+export const payForPro = () => {
   const form = cardForm({ number: '4242 4242 4242 4242', expiry: '12 / 28', cvc: '123', size: 'middle' })
   modal({
     title: 'Upgrade to Pro',
@@ -819,7 +819,7 @@ const changePlan = () => {
     title: 'Compare plans',
     description: 'All plans include every standard in the catalog.',
     content: [h('div', 'pt-plans', {}, ...plans.map(card))],
-    right: [{ label: 'Close', importance: 'outlined' }]
+    right: [{ label: 'Close', type: 'gray', importance: 'outlined' }]
   })
 }
 

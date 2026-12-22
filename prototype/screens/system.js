@@ -7,7 +7,7 @@ import { update } from '../app/store.js'
 
 const home = (options) => createButton({ label: 'Go to Home', leftIcon: 'home', size: 'sm', onclick: () => go('/home'), ...options })
 const screen = (options, breadcrumbs = [['Home']], askAi = 'Which certificates expire this year?') =>
-  page({ breadcrumbs, askAi, content: h('div', 'pt-screen', {}, createEmptyState(options)) })
+  page({ breadcrumbs, askAi, content: h('div', 'pt-screen', {}, createEmptyState({ wide: true, ...options })) })
 
 export const notFound = () =>
   screen({

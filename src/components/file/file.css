@@ -92,7 +92,7 @@
 
 .ss-file__text {
   display: flex;
-  flex: 1 1 150px;
+  flex: 1 1 110px;
   flex-direction: column;
   gap: var(--ss-spacing-1);
   min-width: 0;

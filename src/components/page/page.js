@@ -146,5 +146,34 @@ export const createPageHeading = ({ title, status, description, standard, second
       )
   )
 
-export const createPage = ({ sidebar, header, content = [], chat } = {}) =>
-  h('div', 'ss-page', {}, sidebar, h('div', 'ss-page__main', {}, header, h('main', 'ss-page__content', {}, ...[content].flat())), chat)
+export const createPage = ({ sidebar, header, content = [], chat } = {}) => {
+  const main = h('div', 'ss-page__main', {}, header, h('main', 'ss-page__content', {}, ...[content].flat()))
+  const page = h('div', 'ss-page', {}, sidebar, main, chat)
+  if (!sidebar || !header) return page
+  const toggle = (open) => {
+    if (open) page.dataset.menu = 'open'
+    else delete page.dataset.menu
+    menu.setAttribute('aria-expanded', String(open))
+  }
+  const menu = createIconButton({
+    icon: 'bars-3',
+    label: 'Open menu',
+    type: 'gray',
+    importance: 'outlined',
+    size: 'sm',
+    onclick: () => {
+      toggle(true)
+      sidebar.querySelector('a, button')?.focus()
+    }
+  })
+  menu.classList.add('ss-page__menu')
+  menu.setAttribute('aria-expanded', 'false')
+  header.prepend(menu)
+  sidebar.before(h('div', 'ss-page__shade', { onclick: () => toggle(false) }))
+  sidebar.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape' || !page.dataset.menu) return
+    toggle(false)
+    menu.focus()
+  })
+  return page
+}

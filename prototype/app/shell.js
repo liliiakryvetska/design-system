@@ -49,9 +49,9 @@ const sidebar = () => {
           used: state.account === 'trial' ? 1 : 0,
           total: 1,
           plan: { label: 'Free', theme: 'gray' },
-          button: { label: 'Upgrade to Pro', leftIcon: 'arrow-up-circle', type: 'gray', importance: 'outlined', onclick: () => go('/settings/plan') }
+          button: { label: 'Upgrade to Pro', leftIcon: 'arrow-up-circle', type: 'gray', importance: 'outlined', onclick: () => (path() === '/settings/plan' ? import('../screens/settings.js').then(({ payForPro }) => payForPro()) : go('/settings/plan')) }
         },
-    account: { name: person(), src: isAdmin() ? state.user.photo : '', company: 'Northbeam Steel' },
+    account: { name: person(), src: isAdmin() ? state.user.photo : '', company: state.company.name.replace(/ Inc\.$/, '') },
     onSignOut: () => {
       update({ returnTo: '/home', chat: { ...state.chat, open: false } })
       go('/sign-in')

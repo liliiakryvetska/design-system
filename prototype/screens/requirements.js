@@ -222,7 +222,7 @@ const uploadRow = (material, name) => {
     const mark = document.createComment('')
     button.replaceWith(mark)
     mark.replaceWith(
-      attachTooltip(button, { text: `First mark as done: ${open.map(({ clause, short }) => `${clause} ${short}`).join(', ')}`, placement: 'top' })
+      attachTooltip(button, { text: `First mark as done: ${open.map(({ clause, short }) => `${clause} ${short}`).join(', ')}`, placement: 'top', align: 'end' })
     )
   }
   return node

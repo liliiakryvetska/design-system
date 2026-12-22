@@ -75,6 +75,16 @@
   left: 0;
 }
 
+.ss-tooltip-anchor > .ss-tooltip--end {
+  right: 0;
+  left: auto;
+}
+
+.ss-tooltip--end::after {
+  right: 5px;
+  left: auto;
+}
+
 .ss-tooltip-anchor > .ss-tooltip--left {
   top: calc(50% - var(--ss-spacing-3));
   right: calc(100% + var(--ss-spacing-1-5));

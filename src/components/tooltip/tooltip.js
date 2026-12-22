@@ -3,8 +3,8 @@ import { createIconButton } from '../icon-button/icon-button.js'
 
 export const tooltipPlacements = ['top', 'bottom', 'left', 'right']
 
-export const createTooltip = ({ text = 'Tooltip text', placement = 'top' } = {}) =>
-  h('span', `ss-tooltip ss-tooltip--${placement}`, { role: 'tooltip', id: uniqueId('ss-tooltip') }, text)
+export const createTooltip = ({ text = 'Tooltip text', placement = 'top', align = 'start' } = {}) =>
+  h('span', `ss-tooltip ss-tooltip--${placement}${align === 'end' ? ' ss-tooltip--end' : ''}`, { role: 'tooltip', id: uniqueId('ss-tooltip') }, text)
 
 export const attachTooltip = (trigger, options) => {
   const tooltip = createTooltip(options)
