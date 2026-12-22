@@ -1,0 +1,113 @@
+.ss-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ss-spacing-1);
+  box-sizing: border-box;
+  max-width: 100%;
+  padding: calc(var(--ss-spacing-0-5) - var(--ss-spacing-px)) calc(var(--ss-spacing-2) - var(--ss-spacing-px));
+  border: var(--ss-border-width-1) solid var(--badge-border, transparent);
+  border-radius: var(--ss-corner-radius-sm);
+  background-color: var(--badge-bg);
+  background-clip: border-box;
+  color: var(--badge-text);
+  font-family: var(--ss-font-family);
+  font-size: var(--ss-font-size-xs);
+  font-weight: var(--ss-font-weight-medium);
+  line-height: var(--ss-font-line-height-xs);
+  white-space: nowrap;
+}
+
+.ss-badge--number {
+  min-width: 20px;
+  padding-inline: calc(var(--ss-spacing-1-5) - var(--ss-spacing-px));
+}
+
+.ss-badge__label {
+  overflow: hidden;
+  min-width: 0;
+  padding-bottom: var(--ss-spacing-0-5);
+  text-align: center;
+  text-overflow: ellipsis;
+}
+
+.ss-badge__icon {
+  flex: none;
+  width: var(--ss-icon-size-5);
+  height: var(--ss-icon-size-5);
+}
+
+.ss-badge__remove {
+  flex: none;
+  display: inline-flex;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--ss-corner-radius-xs);
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.ss-badge__remove:focus-visible {
+  outline: none;
+  box-shadow: var(--ss-ring-focus);
+}
+
+.ss-badge--gray {
+  --badge-bg: var(--ss-badge-gray-bg);
+  --badge-text: var(--ss-badge-gray-text);
+}
+
+.ss-badge--outlined.ss-badge--gray {
+  --badge-border: var(--ss-badge-gray-border);
+}
+
+.ss-badge--red {
+  --badge-bg: var(--ss-badge-red-bg);
+  --badge-text: var(--ss-badge-red-text);
+}
+
+.ss-badge--outlined.ss-badge--red {
+  --badge-border: var(--ss-badge-red-border);
+}
+
+.ss-badge--yellow {
+  --badge-bg: var(--ss-badge-yellow-bg);
+  --badge-text: var(--ss-badge-yellow-text);
+}
+
+.ss-badge--outlined.ss-badge--yellow {
+  --badge-border: var(--ss-badge-yellow-border);
+}
+
+.ss-badge--green {
+  --badge-bg: var(--ss-badge-green-bg);
+  --badge-text: var(--ss-badge-green-text);
+}
+
+.ss-badge--outlined.ss-badge--green {
+  --badge-border: var(--ss-badge-green-border);
+}
+
+.ss-badge--blue {
+  --badge-bg: var(--ss-badge-blue-bg);
+  --badge-text: var(--ss-badge-blue-text);
+}
+
+.ss-badge--outlined.ss-badge--blue {
+  --badge-border: var(--ss-badge-blue-border);
+}
+
+.ss-badge--pink {
+  --badge-bg: var(--ss-badge-pink-bg);
+  --badge-text: var(--ss-badge-pink-text);
+}
+
+.ss-badge--outlined.ss-badge--pink {
+  --badge-border: var(--ss-badge-pink-border);
+}
+
+.ss-badge.ss-badge--outlined {
+  --badge-bg: var(--ss-badge-outlined-bg);
+}

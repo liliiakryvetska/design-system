@@ -1,0 +1,71 @@
+.ss-toggle {
+  --toggle-track: var(--ss-toggle-track-off);
+  flex: none;
+  appearance: none;
+  box-sizing: border-box;
+  width: 40px;
+  height: 20px;
+  margin: 0;
+  padding: var(--ss-spacing-0-5);
+  border-radius: var(--ss-corner-radius-full);
+  background-color: var(--toggle-track);
+  cursor: inherit;
+  transition: background-color 120ms ease;
+}
+
+.ss-toggle::before {
+  content: '';
+  display: block;
+  width: 16px;
+  height: 16px;
+  border-radius: var(--ss-corner-radius-full);
+  background-color: var(--ss-toggle-thumb);
+  box-shadow: var(--ss-shadow-xs);
+  transition: transform 120ms ease;
+}
+
+.ss-toggle:checked {
+  --toggle-track: var(--ss-toggle-track-on);
+}
+
+.ss-toggle:checked::before {
+  transform: translateX(20px);
+}
+
+.ss-toggle:is(:hover, [data-state='hovered']),
+.ss-choice:hover .ss-toggle {
+  --toggle-track: var(--ss-toggle-track-off-hover);
+}
+
+.ss-toggle:checked:is(:hover, [data-state='hovered']),
+.ss-choice:hover .ss-toggle:checked {
+  --toggle-track: var(--ss-toggle-track-on-hover);
+}
+
+.ss-toggle.ss-toggle:disabled {
+  --toggle-track: var(--ss-toggle-track-disabled);
+}
+
+.ss-toggle.ss-toggle:disabled:checked {
+  --toggle-track: var(--ss-toggle-track-on-disabled);
+}
+
+.ss-toggle:disabled::before {
+  background-color: var(--ss-toggle-thumb-disabled);
+  box-shadow: none;
+}
+
+.ss-choice--toggle {
+  align-items: flex-start;
+}
+
+.ss-choice--toggle.ss-choice--help {
+  display: flex;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ss-toggle,
+  .ss-toggle::before {
+    transition: none;
+  }
+}

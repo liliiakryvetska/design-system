@@ -1,0 +1,40 @@
+.ss-scroll {
+  overflow: auto;
+}
+
+.ss-scroll::-webkit-scrollbar {
+  width: 16px;
+  height: 16px;
+}
+
+.ss-scroll::-webkit-scrollbar-track,
+.ss-scroll::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+.ss-scroll::-webkit-scrollbar-thumb {
+  border: 6px solid transparent;
+  border-block-width: 4px;
+  border-radius: var(--ss-corner-radius-full);
+  background-color: var(--ss-scroll-thumb);
+  background-clip: padding-box;
+}
+
+.ss-scroll::-webkit-scrollbar-thumb:horizontal {
+  border-width: 6px var(--ss-border-width-4);
+}
+
+.ss-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: var(--ss-scroll-thumb-hover);
+}
+
+.ss-scroll::-webkit-scrollbar-thumb:active {
+  background-color: var(--ss-scroll-thumb-pressed);
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  .ss-scroll {
+    scrollbar-color: var(--ss-scroll-thumb) transparent;
+    scrollbar-width: thin;
+  }
+}

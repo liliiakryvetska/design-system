@@ -84,3 +84,35 @@ code {
   gap: var(--ss-spacing-1);
   overflow-wrap: anywhere;
 }
+
+.catalog-item {
+  display: grid;
+  gap: var(--ss-spacing-2);
+}
+
+.catalog-label {
+  margin: 0;
+  color: var(--ss-text-tertiary);
+  font-size: var(--ss-font-size-sm);
+}
+
+.catalog-width {
+  display: grid;
+  gap: var(--ss-spacing-4);
+  width: 100%;
+}
+
+.catalog-icon {
+  display: grid;
+  gap: var(--ss-spacing-2);
+  overflow-wrap: anywhere;
+}
+
+.catalog-icon svg {
+  width: var(--ss-icon-size-2);
+  height: var(--ss-icon-size-2);
+}
+
+.catalog-field {
+  width: 280px;
+}

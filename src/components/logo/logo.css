@@ -1,0 +1,36 @@
+.ss-logo {
+  display: block;
+  width: auto;
+}
+
+.ss-logo__mark-light {
+  fill: var(--ss-logo-mark-light);
+}
+
+.ss-logo__mark {
+  fill: var(--ss-logo-mark);
+}
+
+.ss-logo__wordmark {
+  fill: var(--ss-logo-wordmark);
+}
+
+.ss-logo--reversed .ss-logo__wordmark {
+  fill: var(--ss-logo-wordmark-inverse);
+}
+
+.ss-logo--black .ss-logo__mark-light {
+  fill: var(--ss-logo-one-color-black-light);
+}
+
+.ss-logo--black :is(.ss-logo__mark, .ss-logo__wordmark) {
+  fill: var(--ss-logo-one-color-black);
+}
+
+:is(.ss-logo--white, .ss-logo--on-orange) .ss-logo__mark-light {
+  fill: var(--ss-logo-one-color-white-light);
+}
+
+:is(.ss-logo--white, .ss-logo--on-orange) :is(.ss-logo__mark, .ss-logo__wordmark) {
+  fill: var(--ss-logo-one-color-white);
+}

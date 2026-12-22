@@ -1,7 +1,6 @@
-import { iconNames } from '../../icons/icons.js'
 import { buttonImportances, buttonSizes, buttonTypes, createButton } from './button.js'
 
-const icons = [undefined, ...iconNames.filter((name) => name !== 'loading')]
+const icons = [undefined, 'plus', 'chevron-down', 'arrow-right', 'check', 'trash', 'pencil']
 const states = ['default', 'hovered', 'pressed', 'loading', 'focused', 'disabled']
 
 const element = (tag, className, ...children) => {

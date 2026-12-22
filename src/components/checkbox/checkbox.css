@@ -1,0 +1,123 @@
+.ss-choice {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ss-spacing-3);
+  max-width: 100%;
+  color: var(--ss-text-primary);
+  font-family: var(--ss-font-family);
+  cursor: pointer;
+}
+
+.ss-choice--help {
+  display: flex;
+  align-items: flex-start;
+}
+
+.ss-choice__content {
+  flex: 1;
+  min-width: 0;
+}
+
+.ss-choice__title {
+  display: flex;
+  align-items: center;
+  gap: var(--ss-spacing-2);
+}
+
+.ss-choice__label {
+  min-width: 0;
+  font-size: var(--ss-font-size-sm);
+  font-weight: var(--ss-font-weight-medium);
+  line-height: var(--ss-font-line-height-sm);
+}
+
+.ss-choice__help {
+  display: block;
+  color: var(--ss-text-tertiary);
+  font-size: var(--ss-font-size-sm);
+  font-weight: var(--ss-font-weight-regular);
+  line-height: var(--ss-font-line-height-sm);
+}
+
+.ss-choice:has(input:disabled) {
+  cursor: not-allowed;
+}
+
+.ss-choice:has(input:disabled) :is(.ss-choice__label, .ss-choice__help) {
+  color: var(--ss-text-disabled);
+}
+
+.ss-checkbox {
+  flex: none;
+  appearance: none;
+  box-sizing: border-box;
+  width: var(--ss-icon-size-2);
+  height: var(--ss-icon-size-2);
+  margin: 0;
+  border: var(--ss-border-width-1) solid var(--ss-control-border);
+  border-radius: var(--ss-corner-radius-sm);
+  background-color: var(--ss-control-bg);
+  cursor: inherit;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+.ss-checkbox::before {
+  content: '';
+  display: none;
+  width: 100%;
+  height: 100%;
+  background-color: var(--ss-control-check-icon);
+  mask: var(--checkbox-mark) center / 24px 24px no-repeat;
+}
+
+.ss-checkbox:is(:checked, :indeterminate)::before {
+  display: block;
+}
+
+.ss-checkbox:checked {
+  --checkbox-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M18.311 7.19a1.5 1.5 0 0 1 0 2.12l-7.5 7.5a1.5 1.5 0 0 1-2.12 0l-3-3a1.5 1.5 0 0 1 2.121-2.12l1.94 1.939 6.438-6.44a1.5 1.5 0 0 1 2.121 0Z'/%3E%3C/svg%3E");
+}
+
+.ss-checkbox:indeterminate {
+  --checkbox-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='4.5' y='10.5' width='15' height='3' rx='1.5'/%3E%3C/svg%3E");
+}
+
+:is(.ss-checkbox, .ss-radio):is(:hover, [data-state='hovered']),
+.ss-choice:hover :is(.ss-checkbox, .ss-radio) {
+  border-color: var(--ss-control-border-hover);
+}
+
+:is(.ss-checkbox, .ss-radio):is(:checked, :indeterminate):not(.ss-radio:not(:checked)) {
+  border-color: var(--ss-control-checked-bg);
+  background-color: var(--ss-control-checked-bg);
+}
+
+:is(.ss-checkbox, .ss-radio):is(:checked, :indeterminate):not(.ss-radio:not(:checked)):is(:hover, [data-state='hovered']),
+.ss-choice:hover :is(.ss-checkbox, .ss-radio):is(:checked, :indeterminate):not(.ss-radio:not(:checked)) {
+  border-color: var(--ss-control-checked-bg-hover);
+  background-color: var(--ss-control-checked-bg-hover);
+}
+
+:is(.ss-checkbox, .ss-radio, .ss-toggle):is(:focus-visible, [data-state='focused']) {
+  outline: 2px solid transparent;
+  box-shadow: var(--ss-ring-focus);
+}
+
+:is(.ss-checkbox, .ss-radio)[aria-invalid='true']:not(:disabled) {
+  border-color: var(--ss-input-border-error);
+}
+
+:is(.ss-checkbox, .ss-radio)[aria-invalid='true']:not(:disabled, :checked, :indeterminate),
+.ss-radio[aria-invalid='true']:not(:disabled, :checked) {
+  background-color: var(--ss-control-bg);
+}
+
+:is(.ss-checkbox, .ss-radio):disabled:disabled:disabled:disabled {
+  border-color: var(--ss-control-disabled-border);
+  background-color: var(--ss-control-disabled-bg);
+}
+
+:is(.ss-checkbox, .ss-radio):disabled:disabled:disabled:disabled:is(:checked, .ss-checkbox:indeterminate) {
+  border-color: var(--ss-control-checked-bg-disabled);
+  background-color: var(--ss-control-checked-bg-disabled);
+}

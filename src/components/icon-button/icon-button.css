@@ -1,0 +1,96 @@
+.ss-icon-button {
+  position: relative;
+  isolation: isolate;
+  flex: none;
+  gap: 0;
+}
+
+.ss-icon-button.ss-button--xl,
+.ss-icon-button.ss-button--l {
+  padding: calc(var(--ss-spacing-2-5) - var(--ss-spacing-px));
+}
+
+.ss-icon-button.ss-button--base,
+.ss-icon-button.ss-button--sm {
+  padding: calc(var(--ss-spacing-2) - var(--ss-spacing-px));
+}
+
+.ss-icon-button.ss-button--xs {
+  padding: calc(var(--ss-spacing-1-5) - var(--ss-spacing-px));
+}
+
+.ss-icon-button.ss-button--base .ss-button__icon {
+  width: var(--ss-icon-size-2);
+  height: var(--ss-icon-size-2);
+}
+
+.ss-icon-button.ss-button--text {
+  --button-bg: transparent;
+  --icon-button-halo: transparent;
+  padding: 0;
+}
+
+.ss-icon-button.ss-button--text::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: calc(-1 * var(--ss-spacing-2));
+  border-radius: var(--ss-corner-radius-full);
+  background-color: var(--icon-button-halo);
+  transition: background-color 120ms ease;
+}
+
+.ss-icon-button.ss-button--text.ss-button--xl::before {
+  inset: calc(-1 * var(--ss-spacing-2-5));
+}
+
+.ss-icon-button.ss-button--text.ss-button--sm::before,
+.ss-icon-button.ss-button--text.ss-button--xs::before {
+  inset: calc(-1 * var(--ss-spacing-1-5));
+}
+
+.ss-icon-button.ss-button--text.ss-button--primary:is(:hover, [data-state='hovered']) {
+  --icon-button-halo: var(--ss-button-primary-text-bg-hover);
+}
+
+.ss-icon-button.ss-button--text.ss-button--primary:is(:active, [data-state='pressed']) {
+  --icon-button-halo: var(--ss-button-primary-text-bg-pressed);
+}
+
+.ss-icon-button.ss-button--text.ss-button--destructive:is(:hover, [data-state='hovered']) {
+  --icon-button-halo: var(--ss-button-destructive-text-bg-hover);
+}
+
+.ss-icon-button.ss-button--text.ss-button--destructive:is(:active, [data-state='pressed']) {
+  --icon-button-halo: var(--ss-button-destructive-text-bg-pressed);
+}
+
+.ss-icon-button.ss-button--text.ss-button--green:is(:hover, [data-state='hovered']) {
+  --icon-button-halo: var(--ss-button-green-text-bg-hover);
+}
+
+.ss-icon-button.ss-button--text.ss-button--green:is(:active, [data-state='pressed']) {
+  --icon-button-halo: var(--ss-button-green-text-bg-pressed);
+}
+
+.ss-icon-button.ss-button--text.ss-button--gray:is(:hover, [data-state='hovered']) {
+  --icon-button-halo: var(--ss-button-gray-text-bg-hover);
+}
+
+.ss-icon-button.ss-button--text.ss-button--gray:is(:active, [data-state='pressed']) {
+  --icon-button-halo: var(--ss-button-gray-text-bg-pressed);
+}
+
+.ss-icon-button.ss-button--text:is(:focus-visible, [data-state='focused']) {
+  --button-bg: transparent;
+  --icon-button-halo: var(--ss-button-focus-text-bg);
+  box-shadow: none;
+}
+
+.ss-icon-button.ss-button--text:is(:focus-visible, [data-state='focused'])::before {
+  box-shadow: var(--ss-ring-focus);
+}
+
+.ss-icon-button.ss-button--text:is(:disabled, [aria-disabled='true']) {
+  --icon-button-halo: transparent;
+}

@@ -1,4 +1,4 @@
-import { icon } from '../../icons/icons.js'
+import { icon } from '../../utils/dom.js'
 
 export const buttonTypes = ['primary', 'destructive', 'green', 'gray']
 export const buttonImportances = ['filled', 'outlined', 'text']
@@ -9,19 +9,13 @@ const blockClick = (event) => {
   event.stopImmediatePropagation()
 }
 
-const svg = (name, className) => {
-  const template = document.createElement('template')
-  template.innerHTML = icon(name, className)
-  return template.content.firstElementChild
-}
-
 export const setButtonLoading = (button, loading) => {
   if (loading === (button.getAttribute('aria-busy') === 'true')) return
 
   if (loading) {
     button.setAttribute('aria-busy', 'true')
     button.setAttribute('aria-disabled', 'true')
-    button.prepend(svg('loading', 'ss-button__icon ss-button__spinner'))
+    button.prepend(icon('loading', 'ss-button__icon ss-button__spinner'))
     button.addEventListener('click', blockClick, true)
   } else {
     button.removeAttribute('aria-busy')
@@ -52,9 +46,9 @@ export const createButton = ({
   text.className = 'ss-button__label'
   text.textContent = label
 
-  if (leftIcon) button.append(svg(leftIcon, 'ss-button__icon ss-button__icon--start'))
+  if (leftIcon) button.append(icon(leftIcon, 'ss-button__icon ss-button__icon--start'))
   button.append(text)
-  if (rightIcon) button.append(svg(rightIcon, 'ss-button__icon ss-button__icon--end'))
+  if (rightIcon) button.append(icon(rightIcon, 'ss-button__icon ss-button__icon--end'))
   if (loading) setButtonLoading(button, true)
 
   return button
