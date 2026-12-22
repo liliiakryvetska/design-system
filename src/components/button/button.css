@@ -1,0 +1,322 @@
+.ss-button {
+  --button-bg: transparent;
+  --button-border: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  margin: 0;
+  border: var(--ss-border-width-1) solid var(--button-border);
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  font-family: var(--ss-font-family);
+  font-weight: var(--ss-font-weight-semibold);
+  text-align: center;
+  text-decoration: none;
+  text-transform: capitalize;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+}
+
+.ss-button__icon {
+  flex: none;
+  color: var(--button-icon);
+  transition: color 120ms ease;
+}
+
+.ss-button__label {
+  min-width: 0;
+}
+
+.ss-button--xs {
+  gap: var(--ss-spacing-1);
+  padding: calc(var(--ss-spacing-1-5) - var(--ss-border-width-1)) calc(var(--ss-spacing-2-5) - var(--ss-border-width-1));
+  border-radius: var(--ss-corner-radius-sm);
+  font-size: var(--ss-font-size-xs);
+  line-height: var(--ss-font-line-height-xs);
+}
+
+.ss-button--xs .ss-button__icon {
+  width: var(--ss-icon-size-4);
+  height: var(--ss-icon-size-4);
+}
+
+.ss-button--sm {
+  gap: var(--ss-spacing-1);
+  padding: calc(var(--ss-spacing-2) - var(--ss-border-width-1)) calc(var(--ss-spacing-3-5) - var(--ss-border-width-1));
+  border-radius: var(--ss-corner-radius-md);
+  font-size: var(--ss-font-size-sm);
+  line-height: var(--ss-font-line-height-sm);
+}
+
+.ss-button--sm .ss-button__icon {
+  width: var(--ss-icon-size-3);
+  height: var(--ss-icon-size-3);
+}
+
+.ss-button--base {
+  gap: var(--ss-spacing-1-5);
+  padding: calc(var(--ss-spacing-2) - var(--ss-border-width-1)) calc(var(--ss-spacing-4) - var(--ss-border-width-1));
+  border-radius: var(--ss-corner-radius-md);
+  font-size: var(--ss-font-size-base);
+  line-height: var(--ss-font-line-height-base);
+}
+
+.ss-button--base .ss-button__icon {
+  width: var(--ss-icon-size-3);
+  height: var(--ss-icon-size-3);
+}
+
+.ss-button--l {
+  gap: var(--ss-spacing-2);
+  padding: calc(var(--ss-spacing-2) - var(--ss-border-width-1)) calc(var(--ss-spacing-5) - var(--ss-border-width-1));
+  border-radius: var(--ss-corner-radius-lg);
+  font-size: var(--ss-font-size-lg);
+  line-height: var(--ss-font-line-height-lg);
+}
+
+.ss-button--l .ss-button__icon {
+  width: var(--ss-icon-size-2);
+  height: var(--ss-icon-size-2);
+}
+
+.ss-button--xl {
+  gap: var(--ss-spacing-2);
+  padding: calc(var(--ss-spacing-2-5) - var(--ss-border-width-1)) calc(var(--ss-spacing-5) - var(--ss-border-width-1));
+  border-radius: var(--ss-corner-radius-lg);
+  font-size: var(--ss-font-size-lg);
+  line-height: var(--ss-font-line-height-lg);
+}
+
+.ss-button--xl .ss-button__icon {
+  width: var(--ss-icon-size-1);
+  height: var(--ss-icon-size-1);
+}
+
+.ss-button--text {
+  padding: 0;
+  border: 0;
+  border-radius: var(--ss-corner-radius-xs);
+}
+
+.ss-button--primary.ss-button--filled {
+  --button-bg: var(--ss-button-primary-filled-bg);
+  --button-text: var(--ss-button-primary-filled-text);
+  --button-icon: var(--ss-button-primary-filled-icon);
+}
+
+.ss-button--primary.ss-button--filled:is(:hover, :active, [data-state="hovered"], [data-state="pressed"]) {
+  --button-bg: var(--ss-button-primary-filled-bg-hover);
+}
+
+.ss-button--primary.ss-button--filled:is(:active, [data-state="pressed"]) {
+  --button-bg: var(--ss-button-primary-filled-bg-pressed);
+}
+
+.ss-button--primary.ss-button--filled[aria-busy="true"] {
+  --button-bg: var(--ss-button-primary-filled-bg-loading);
+}
+
+.ss-button--primary.ss-button--outlined {
+  --button-bg: var(--ss-button-primary-outlined-bg);
+  --button-border: var(--ss-button-primary-outlined-border);
+  --button-text: var(--ss-button-primary-outlined-text);
+  --button-icon: var(--ss-button-primary-outlined-icon);
+}
+
+.ss-button--primary.ss-button--outlined:is(:hover, :active, [data-state="hovered"], [data-state="pressed"]) {
+  --button-bg: var(--ss-button-primary-outlined-bg-hover);
+  --button-border: var(--ss-button-primary-outlined-border-hover);
+  --button-text: var(--ss-button-primary-outlined-text-hover);
+  --button-icon: var(--ss-button-primary-outlined-icon-hover);
+}
+
+.ss-button--primary.ss-button--outlined:is(:active, [data-state="pressed"]) {
+  --button-bg: var(--ss-button-primary-outlined-bg-pressed);
+}
+
+.ss-button--primary.ss-button--text {
+  --button-text: var(--ss-button-primary-text-text);
+  --button-icon: var(--ss-button-primary-text-icon);
+}
+
+.ss-button--primary.ss-button--text:is(:hover, :active, [data-state="hovered"], [data-state="pressed"]) {
+  --button-text: var(--ss-button-primary-text-text-hover);
+  --button-icon: var(--ss-button-primary-text-icon-hover);
+}
+
+.ss-button--destructive.ss-button--filled {
+  --button-bg: var(--ss-button-destructive-filled-bg);
+  --button-text: var(--ss-button-destructive-filled-text);
+  --button-icon: var(--ss-button-destructive-filled-icon);
+}
+
+.ss-button--destructive.ss-button--filled:is(:hover, :active, [data-state="hovered"], [data-state="pressed"]) {
+  --button-bg: var(--ss-button-destructive-filled-bg-hover);
+}
+
+.ss-button--destructive.ss-button--filled:is(:active, [data-state="pressed"]) {
+  --button-bg: var(--ss-button-destructive-filled-bg-pressed);
+}
+
+.ss-button--destructive.ss-button--filled[aria-busy="true"] {
+  --button-bg: var(--ss-button-destructive-filled-bg-loading);
+}
+
+.ss-button--destructive.ss-button--outlined {
+  --button-bg: var(--ss-button-destructive-outlined-bg);
+  --button-border: var(--ss-button-destructive-outlined-border);
+  --button-text: var(--ss-button-destructive-outlined-text);
+  --button-icon: var(--ss-button-destructive-outlined-icon);
+}
+
+.ss-button--destructive.ss-button--outlined:is(:hover, :active, [data-state="hovered"], [data-state="pressed"]) {
+  --button-bg: var(--ss-button-destructive-outlined-bg-hover);
+  --button-border: var(--ss-button-destructive-outlined-border-hover);
+  --button-text: var(--ss-button-destructive-outlined-text-hover);
+  --button-icon: var(--ss-button-destructive-outlined-icon-hover);
+}
+
+.ss-button--destructive.ss-button--outlined:is(:active, [data-state="pressed"]) {
+  --button-bg: var(--ss-button-destructive-outlined-bg-pressed);
+}
+
+.ss-button--destructive.ss-button--text {
+  --button-text: var(--ss-button-destructive-text-text);
+  --button-icon: var(--ss-button-destructive-text-icon);
+}
+
+.ss-button--destructive.ss-button--text:is(:hover, :active, [data-state="hovered"], [data-state="pressed"]) {
+  --button-text: var(--ss-button-destructive-text-text-hover);
+  --button-icon: var(--ss-button-destructive-text-icon-hover);
+}
+
+.ss-button--green.ss-button--filled {
+  --button-bg: var(--ss-button-green-filled-bg);
+  --button-text: var(--ss-button-green-filled-text);
+  --button-icon: var(--ss-button-green-filled-icon);
+}
+
+.ss-button--green.ss-button--filled:is(:hover, :active, [data-state="hovered"], [data-state="pressed"]) {
+  --button-bg: var(--ss-button-green-filled-bg-hover);
+}
+
+.ss-button--green.ss-button--filled:is(:active, [data-state="pressed"]) {
+  --button-bg: var(--ss-button-green-filled-bg-pressed);
+}
+
+.ss-button--green.ss-button--filled[aria-busy="true"] {
+  --button-bg: var(--ss-button-green-filled-bg-loading);
+}
+
+.ss-button--green.ss-button--outlined {
+  --button-bg: var(--ss-button-green-outlined-bg);
+  --button-border: var(--ss-button-green-outlined-border);
+  --button-text: var(--ss-button-green-outlined-text);
+  --button-icon: var(--ss-button-green-outlined-icon);
+}
+
+.ss-button--green.ss-button--outlined:is(:hover, :active, [data-state="hovered"], [data-state="pressed"]) {
+  --button-bg: var(--ss-button-green-outlined-bg-hover);
+  --button-border: var(--ss-button-green-outlined-border-hover);
+  --button-text: var(--ss-button-green-outlined-text-hover);
+  --button-icon: var(--ss-button-green-outlined-icon-hover);
+}
+
+.ss-button--green.ss-button--outlined:is(:active, [data-state="pressed"]) {
+  --button-bg: var(--ss-button-green-outlined-bg-pressed);
+}
+
+.ss-button--green.ss-button--text {
+  --button-text: var(--ss-button-green-text-text);
+  --button-icon: var(--ss-button-green-text-icon);
+}
+
+.ss-button--green.ss-button--text:is(:hover, :active, [data-state="hovered"], [data-state="pressed"]) {
+  --button-text: var(--ss-button-green-text-text-hover);
+  --button-icon: var(--ss-button-green-text-icon-hover);
+}
+
+.ss-button--gray.ss-button--outlined {
+  --button-bg: var(--ss-button-gray-outlined-bg);
+  --button-border: var(--ss-button-gray-outlined-border);
+  --button-text: var(--ss-button-gray-outlined-text);
+  --button-icon: var(--ss-button-gray-outlined-icon);
+}
+
+.ss-button--gray.ss-button--outlined:is(:hover, :active, [data-state="hovered"], [data-state="pressed"]) {
+  --button-bg: var(--ss-button-gray-outlined-bg-hover);
+  --button-border: var(--ss-button-gray-outlined-border-hover);
+  --button-text: var(--ss-button-gray-outlined-text-hover);
+  --button-icon: var(--ss-button-gray-outlined-icon-hover);
+}
+
+.ss-button--gray.ss-button--outlined:is(:active, [data-state="pressed"]) {
+  --button-bg: var(--ss-button-gray-outlined-bg-pressed);
+}
+
+.ss-button--gray.ss-button--text {
+  --button-text: var(--ss-button-gray-text-text);
+  --button-icon: var(--ss-button-gray-text-icon);
+}
+
+.ss-button--gray.ss-button--text:is(:hover, :active, [data-state="hovered"], [data-state="pressed"]) {
+  --button-text: var(--ss-button-gray-text-text-hover);
+  --button-icon: var(--ss-button-gray-text-icon-hover);
+}
+
+.ss-button:is(:focus-visible, [data-state="focused"]) {
+  outline: 2px solid transparent;
+  box-shadow: var(--ss-ring-focus);
+}
+
+.ss-button--text:is(:focus-visible, [data-state="focused"]) {
+  --button-bg: var(--ss-button-focus-text-bg);
+}
+
+.ss-button.ss-button:is(:disabled, [aria-disabled="true"]):not([aria-busy="true"]) {
+  --button-bg: var(--ss-button-disabled-bg);
+  --button-border: transparent;
+  --button-text: var(--ss-button-disabled-text);
+  --button-icon: var(--ss-button-disabled-icon);
+  cursor: not-allowed;
+}
+
+.ss-button--outlined.ss-button--outlined:is(:disabled, [aria-disabled="true"]):not([aria-busy="true"]) {
+  --button-border: var(--ss-button-disabled-border);
+}
+
+.ss-button--text.ss-button--text:is(:disabled, [aria-disabled="true"]):not([aria-busy="true"]) {
+  --button-bg: transparent;
+}
+
+.ss-button[aria-busy="true"] {
+  pointer-events: none;
+}
+
+.ss-button[aria-busy="true"] .ss-button__icon--start,
+.ss-button[aria-busy="true"]:not(:has(.ss-button__icon--start)) .ss-button__icon--end {
+  display: none;
+}
+
+.ss-button__spinner {
+  animation: ss-button-spin 800ms linear infinite;
+}
+
+@keyframes ss-button-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ss-button,
+  .ss-button__icon {
+    transition: none;
+  }
+
+  .ss-button__spinner {
+    animation-duration: 3s;
+  }
+}

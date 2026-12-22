@@ -1,0 +1,730 @@
+{
+  "text-xs": {
+    "light": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.light}",
+        "fontSize": "{font.size.xs}",
+        "lineHeight": 16,
+        "textCase": "none"
+      }
+    },
+    "normal": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.regular}",
+        "fontSize": "{font.size.xs}",
+        "lineHeight": 16,
+        "textCase": "none"
+      }
+    },
+    "medium": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.medium}",
+        "fontSize": "{font.size.xs}",
+        "lineHeight": 16,
+        "textCase": "none"
+      }
+    },
+    "semibold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.semibold}",
+        "fontSize": "{font.size.xs}",
+        "lineHeight": 16,
+        "textCase": "none"
+      }
+    },
+    "bold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.bold}",
+        "fontSize": "{font.size.xs}",
+        "lineHeight": 16,
+        "textCase": "none"
+      }
+    }
+  },
+  "text-sm": {
+    "light": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.light}",
+        "fontSize": "{font.size.sm}",
+        "lineHeight": 20,
+        "textCase": "none"
+      }
+    },
+    "normal": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.regular}",
+        "fontSize": "{font.size.sm}",
+        "lineHeight": 20,
+        "textCase": "none"
+      }
+    },
+    "medium": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.medium}",
+        "fontSize": "{font.size.sm}",
+        "lineHeight": 20,
+        "textCase": "none"
+      }
+    },
+    "semibold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.semibold}",
+        "fontSize": "{font.size.sm}",
+        "lineHeight": 20,
+        "textCase": "none"
+      }
+    },
+    "bold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.bold}",
+        "fontSize": "{font.size.sm}",
+        "lineHeight": 20,
+        "textCase": "none"
+      }
+    }
+  },
+  "text-base": {
+    "light": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.light}",
+        "fontSize": "{font.size.base}",
+        "lineHeight": 24,
+        "textCase": "none"
+      }
+    },
+    "normal": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.regular}",
+        "fontSize": "{font.size.base}",
+        "lineHeight": 24,
+        "textCase": "none"
+      }
+    },
+    "medium": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.medium}",
+        "fontSize": "{font.size.base}",
+        "lineHeight": 24,
+        "textCase": "none"
+      }
+    },
+    "semibold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.semibold}",
+        "fontSize": "{font.size.base}",
+        "lineHeight": 24,
+        "textCase": "none"
+      }
+    },
+    "bold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.bold}",
+        "fontSize": "{font.size.base}",
+        "lineHeight": 24,
+        "textCase": "none"
+      }
+    }
+  },
+  "text-lg": {
+    "light": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.light}",
+        "fontSize": "{font.size.lg}",
+        "lineHeight": 28,
+        "textCase": "none"
+      }
+    },
+    "normal": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.regular}",
+        "fontSize": "{font.size.lg}",
+        "lineHeight": 28,
+        "textCase": "none"
+      }
+    },
+    "medium": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.medium}",
+        "fontSize": "{font.size.lg}",
+        "lineHeight": 28,
+        "textCase": "none"
+      }
+    },
+    "semibold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.semibold}",
+        "fontSize": "{font.size.lg}",
+        "lineHeight": 28,
+        "textCase": "none"
+      }
+    },
+    "bold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.bold}",
+        "fontSize": "{font.size.lg}",
+        "lineHeight": 28,
+        "textCase": "none"
+      }
+    }
+  },
+  "text-xl": {
+    "light": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.light}",
+        "fontSize": "{font.size.xl}",
+        "lineHeight": 28,
+        "textCase": "none"
+      }
+    },
+    "normal": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.regular}",
+        "fontSize": "{font.size.xl}",
+        "lineHeight": 28,
+        "textCase": "none"
+      }
+    },
+    "medium": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.medium}",
+        "fontSize": "{font.size.xl}",
+        "lineHeight": 28,
+        "textCase": "none"
+      }
+    },
+    "semibold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.semibold}",
+        "fontSize": "{font.size.xl}",
+        "lineHeight": 28,
+        "textCase": "none"
+      }
+    },
+    "bold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.bold}",
+        "fontSize": "{font.size.xl}",
+        "lineHeight": 28,
+        "textCase": "none"
+      }
+    }
+  },
+  "text-2xl": {
+    "light": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.light}",
+        "fontSize": "{font.size.2xl}",
+        "lineHeight": 32,
+        "textCase": "none"
+      }
+    },
+    "normal": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.regular}",
+        "fontSize": "{font.size.2xl}",
+        "lineHeight": 32,
+        "textCase": "none"
+      }
+    },
+    "medium": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.medium}",
+        "fontSize": "{font.size.2xl}",
+        "lineHeight": 32,
+        "textCase": "none"
+      }
+    },
+    "semibold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.semibold}",
+        "fontSize": "{font.size.2xl}",
+        "lineHeight": 32,
+        "textCase": "none"
+      }
+    },
+    "bold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.bold}",
+        "fontSize": "{font.size.2xl}",
+        "lineHeight": 32,
+        "textCase": "none"
+      }
+    }
+  },
+  "text-3xl": {
+    "light": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.light}",
+        "fontSize": "{font.size.3xl}",
+        "lineHeight": 36,
+        "textCase": "none"
+      }
+    },
+    "normal": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.regular}",
+        "fontSize": "{font.size.3xl}",
+        "lineHeight": 36,
+        "textCase": "none"
+      }
+    },
+    "medium": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.medium}",
+        "fontSize": "{font.size.3xl}",
+        "lineHeight": 36,
+        "textCase": "none"
+      }
+    },
+    "semibold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.semibold}",
+        "fontSize": "{font.size.3xl}",
+        "lineHeight": 36,
+        "textCase": "none"
+      }
+    },
+    "bold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.bold}",
+        "fontSize": "{font.size.3xl}",
+        "lineHeight": 36,
+        "textCase": "none"
+      }
+    }
+  },
+  "text-4xl": {
+    "light": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.light}",
+        "fontSize": "{font.size.4xl}",
+        "lineHeight": 40,
+        "textCase": "none"
+      }
+    },
+    "normal": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.regular}",
+        "fontSize": "{font.size.4xl}",
+        "lineHeight": 40,
+        "textCase": "none"
+      }
+    },
+    "medium": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.medium}",
+        "fontSize": "{font.size.4xl}",
+        "lineHeight": 40,
+        "textCase": "none"
+      }
+    },
+    "semibold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.semibold}",
+        "fontSize": "{font.size.4xl}",
+        "lineHeight": 40,
+        "textCase": "none"
+      }
+    },
+    "bold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.bold}",
+        "fontSize": "{font.size.4xl}",
+        "lineHeight": 40,
+        "textCase": "none"
+      }
+    }
+  },
+  "text-5xl": {
+    "light": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.light}",
+        "fontSize": "{font.size.5xl}",
+        "lineHeight": 48,
+        "textCase": "none"
+      }
+    },
+    "normal": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.regular}",
+        "fontSize": "{font.size.5xl}",
+        "lineHeight": 48,
+        "textCase": "none"
+      }
+    },
+    "medium": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.medium}",
+        "fontSize": "{font.size.5xl}",
+        "lineHeight": 48,
+        "textCase": "none"
+      }
+    },
+    "semibold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.semibold}",
+        "fontSize": "{font.size.5xl}",
+        "lineHeight": 48,
+        "textCase": "none"
+      }
+    },
+    "bold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.bold}",
+        "fontSize": "{font.size.5xl}",
+        "lineHeight": 48,
+        "textCase": "none"
+      }
+    }
+  },
+  "text-6xl": {
+    "light": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.light}",
+        "fontSize": "{font.size.6xl}",
+        "lineHeight": 60,
+        "textCase": "none"
+      }
+    },
+    "normal": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.regular}",
+        "fontSize": "{font.size.6xl}",
+        "lineHeight": 60,
+        "textCase": "none"
+      }
+    },
+    "medium": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.medium}",
+        "fontSize": "{font.size.6xl}",
+        "lineHeight": 60,
+        "textCase": "none"
+      }
+    },
+    "semibold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.semibold}",
+        "fontSize": "{font.size.6xl}",
+        "lineHeight": 60,
+        "textCase": "none"
+      }
+    },
+    "bold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.bold}",
+        "fontSize": "{font.size.6xl}",
+        "lineHeight": 60,
+        "textCase": "none"
+      }
+    }
+  },
+  "text-7xl": {
+    "light": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.light}",
+        "fontSize": "{font.size.7xl}",
+        "lineHeight": 72,
+        "textCase": "none"
+      }
+    },
+    "normal": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.regular}",
+        "fontSize": "{font.size.7xl}",
+        "lineHeight": 72,
+        "textCase": "none"
+      }
+    },
+    "medium": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.medium}",
+        "fontSize": "{font.size.7xl}",
+        "lineHeight": 72,
+        "textCase": "none"
+      }
+    },
+    "semibold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.semibold}",
+        "fontSize": "{font.size.7xl}",
+        "lineHeight": 72,
+        "textCase": "none"
+      }
+    },
+    "bold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.bold}",
+        "fontSize": "{font.size.7xl}",
+        "lineHeight": 72,
+        "textCase": "none"
+      }
+    }
+  },
+  "text-8xl": {
+    "light": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.light}",
+        "fontSize": "{font.size.8xl}",
+        "lineHeight": 96,
+        "textCase": "none"
+      }
+    },
+    "normal": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.regular}",
+        "fontSize": "{font.size.8xl}",
+        "lineHeight": 96,
+        "textCase": "none"
+      }
+    },
+    "medium": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.medium}",
+        "fontSize": "{font.size.8xl}",
+        "lineHeight": 96,
+        "textCase": "none"
+      }
+    },
+    "semibold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.semibold}",
+        "fontSize": "{font.size.8xl}",
+        "lineHeight": 96,
+        "textCase": "none"
+      }
+    },
+    "bold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.bold}",
+        "fontSize": "{font.size.8xl}",
+        "lineHeight": 96,
+        "textCase": "none"
+      }
+    }
+  },
+  "text-9xl": {
+    "light": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.light}",
+        "fontSize": "{font.size.9xl}",
+        "lineHeight": 128,
+        "textCase": "none"
+      }
+    },
+    "normal": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.regular}",
+        "fontSize": "{font.size.9xl}",
+        "lineHeight": 128,
+        "textCase": "none"
+      }
+    },
+    "medium": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.medium}",
+        "fontSize": "{font.size.9xl}",
+        "lineHeight": 128,
+        "textCase": "none"
+      }
+    },
+    "semibold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.semibold}",
+        "fontSize": "{font.size.9xl}",
+        "lineHeight": 128,
+        "textCase": "none"
+      }
+    },
+    "bold": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.bold}",
+        "fontSize": "{font.size.9xl}",
+        "lineHeight": 128,
+        "textCase": "none"
+      }
+    }
+  },
+  "button": {
+    "xl": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.semibold}",
+        "fontSize": "{font.size.lg}",
+        "lineHeight": 28,
+        "textCase": "capitalize"
+      }
+    },
+    "l": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.semibold}",
+        "fontSize": "{font.size.lg}",
+        "lineHeight": 28,
+        "textCase": "capitalize"
+      }
+    },
+    "base": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.semibold}",
+        "fontSize": "{font.size.base}",
+        "lineHeight": 24,
+        "textCase": "capitalize"
+      }
+    },
+    "sm": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.semibold}",
+        "fontSize": "{font.size.sm}",
+        "lineHeight": 20,
+        "textCase": "capitalize"
+      }
+    },
+    "xs": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontWeight": "{font.weight.semibold}",
+        "fontSize": "{font.size.xs}",
+        "lineHeight": 16,
+        "textCase": "capitalize"
+      }
+    }
+  }
+}

@@ -1,0 +1,596 @@
+{
+  "surface": {
+    "default": {
+      "overlay": {
+        "$type": "color",
+        "$value": "{black.70}"
+      },
+      "base": {
+        "$type": "color",
+        "$value": "#201c1a"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{stone.900}"
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{stone.700}"
+      },
+      "hover": {
+        "$type": "color",
+        "$value": "{orange.500-10}"
+      },
+      "pressed": {
+        "$type": "color",
+        "$value": "{orange.500-20}"
+      },
+      "tertiary": {
+        "$type": "color",
+        "$value": "{stone.900}"
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": "{stone.100}"
+      },
+      "transparent": {
+        "$type": "color",
+        "$value": "{white.0}"
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{stone.600}"
+      },
+      "fade": {
+        "$type": "color",
+        "$value": "{stone.850-0}"
+      },
+      "subdued": {
+        "$type": "color",
+        "$value": "{stone.900-50}"
+      },
+      "raised": {
+        "$type": "color",
+        "$value": "{stone.800}"
+      }
+    },
+    "brand": {
+      "base": {
+        "$type": "color",
+        "$value": "{orange.700}"
+      },
+      "hover": {
+        "$type": "color",
+        "$value": "{orange.800}"
+      },
+      "pressed": {
+        "$type": "color",
+        "$value": "{orange.900}"
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{orange.500-15}"
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{orange.500-25}"
+      },
+      "loading": {
+        "$type": "color",
+        "$value": "{orange.900}"
+      }
+    },
+    "success": {
+      "base": {
+        "$type": "color",
+        "$value": "{emerald.700}"
+      },
+      "hover": {
+        "$type": "color",
+        "$value": "{emerald.800}"
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{emerald.500-15}"
+      },
+      "pressed": {
+        "$type": "color",
+        "$value": "{emerald.900}"
+      },
+      "loading": {
+        "$type": "color",
+        "$value": "{emerald.900}"
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{emerald.500-25}"
+      }
+    },
+    "error": {
+      "base": {
+        "$type": "color",
+        "$value": "{red.600}"
+      },
+      "hover": {
+        "$type": "color",
+        "$value": "{red.700}"
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{red.500-15}"
+      },
+      "pressed": {
+        "$type": "color",
+        "$value": "{red.800}"
+      },
+      "loading": {
+        "$type": "color",
+        "$value": "{red.900}"
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{red.500-25}"
+      }
+    },
+    "warning": {
+      "subtle": {
+        "$type": "color",
+        "$value": "{amber.500-15}"
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{amber.500-25}"
+      }
+    },
+    "info": {
+      "subtle": {
+        "$type": "color",
+        "$value": "{blue.500-15}"
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{blue.500-25}"
+      }
+    },
+    "promo": {
+      "glow": {
+        "$type": "color",
+        "$value": "{orange.500-25}"
+      },
+      "peach": {
+        "$type": "color",
+        "$value": "{orange.500-15}"
+      },
+      "cream": {
+        "$type": "color",
+        "$value": "{amber.500-15}"
+      },
+      "blush": {
+        "$type": "color",
+        "$value": "{rose.500-15}"
+      },
+      "glow-fade": {
+        "$type": "color",
+        "$value": "{orange.500-0}"
+      },
+      "peach-fade": {
+        "$type": "color",
+        "$value": "{orange.500-0}"
+      },
+      "cream-fade": {
+        "$type": "color",
+        "$value": "{amber.500-0}"
+      },
+      "blush-fade": {
+        "$type": "color",
+        "$value": "{rose.500-0}"
+      }
+    },
+    "control": {
+      "thumb": {
+        "$type": "color",
+        "$value": "{stone.100}"
+      }
+    },
+    "badge": {
+      "gray": {
+        "$type": "color",
+        "$value": "{white.5}"
+      },
+      "red": {
+        "$type": "color",
+        "$value": "{red.500-15}"
+      },
+      "yellow": {
+        "$type": "color",
+        "$value": "{amber.500-15}"
+      },
+      "green": {
+        "$type": "color",
+        "$value": "{emerald.500-15}"
+      },
+      "blue": {
+        "$type": "color",
+        "$value": "{blue.500-15}"
+      },
+      "pink": {
+        "$type": "color",
+        "$value": "{pink.500-15}"
+      }
+    },
+    "table": {
+      "header": {
+        "$type": "color",
+        "$value": "#0c0a091a"
+      },
+      "pagination": {
+        "$type": "color",
+        "$value": "#0c0a091a"
+      }
+    },
+    "tooltip": {
+      "bg": {
+        "$type": "color",
+        "$value": "{stone.700}"
+      }
+    },
+    "modal": {
+      "bg": {
+        "$type": "color",
+        "$value": "{stone.900}"
+      },
+      "footer": {
+        "$type": "color",
+        "$value": "{stone.950-25}"
+      }
+    }
+  },
+  "text": {
+    "primary": {
+      "$type": "color",
+      "$value": "{stone.50}"
+    },
+    "secondary": {
+      "$type": "color",
+      "$value": "{stone.300}"
+    },
+    "tertiary": {
+      "$type": "color",
+      "$value": "{stone.400}"
+    },
+    "placeholder": {
+      "$type": "color",
+      "$value": "{stone.500}"
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{stone.600}"
+    },
+    "inverse": {
+      "$type": "color",
+      "$value": "{stone.900}"
+    },
+    "on-brand": {
+      "$type": "color",
+      "$value": "{white.100}"
+    },
+    "brand": {
+      "$type": "color",
+      "$value": "{orange.400}"
+    },
+    "brand-hover": {
+      "$type": "color",
+      "$value": "{orange.300}"
+    },
+    "link": {
+      "$type": "color",
+      "$value": "{orange.400}"
+    },
+    "link-hover": {
+      "$type": "color",
+      "$value": "{orange.300}"
+    },
+    "success": {
+      "$type": "color",
+      "$value": "{emerald.400}"
+    },
+    "error": {
+      "$type": "color",
+      "$value": "{red.400}"
+    },
+    "warning": {
+      "$type": "color",
+      "$value": "{amber.400}"
+    },
+    "info": {
+      "$type": "color",
+      "$value": "{blue.400}"
+    },
+    "on-warning": {
+      "$type": "color",
+      "$value": "{stone.900}"
+    },
+    "error-hover": {
+      "$type": "color",
+      "$value": "{red.300}"
+    },
+    "success-hover": {
+      "$type": "color",
+      "$value": "{emerald.300}"
+    },
+    "badge": {
+      "gray": {
+        "$type": "color",
+        "$value": "{stone.300}"
+      },
+      "red": {
+        "$type": "color",
+        "$value": "{red.300}"
+      },
+      "yellow": {
+        "$type": "color",
+        "$value": "{amber.300}"
+      },
+      "green": {
+        "$type": "color",
+        "$value": "{emerald.300}"
+      },
+      "blue": {
+        "$type": "color",
+        "$value": "{blue.300}"
+      },
+      "pink": {
+        "$type": "color",
+        "$value": "{pink.300}"
+      }
+    },
+    "tooltip": {
+      "$type": "color",
+      "$value": "{stone.50}"
+    }
+  },
+  "icon": {
+    "primary": {
+      "$type": "color",
+      "$value": "{stone.100}"
+    },
+    "secondary": {
+      "$type": "color",
+      "$value": "{stone.400}"
+    },
+    "tertiary": {
+      "$type": "color",
+      "$value": "{stone.500}"
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{stone.600}"
+    },
+    "inverse": {
+      "$type": "color",
+      "$value": "{stone.900}"
+    },
+    "on-brand": {
+      "$type": "color",
+      "$value": "{white.100}"
+    },
+    "brand": {
+      "$type": "color",
+      "$value": "{orange.400}"
+    },
+    "brand-hover": {
+      "$type": "color",
+      "$value": "{orange.300}"
+    },
+    "success": {
+      "$type": "color",
+      "$value": "{emerald.400}"
+    },
+    "error": {
+      "$type": "color",
+      "$value": "{red.400}"
+    },
+    "warning": {
+      "$type": "color",
+      "$value": "{amber.400}"
+    },
+    "info": {
+      "$type": "color",
+      "$value": "{blue.400}"
+    },
+    "on-warning": {
+      "$type": "color",
+      "$value": "{stone.900}"
+    },
+    "error-hover": {
+      "$type": "color",
+      "$value": "{red.300}"
+    },
+    "success-hover": {
+      "$type": "color",
+      "$value": "{emerald.300}"
+    },
+    "spinner": {
+      "dot-1": {
+        "$type": "color",
+        "$value": "{orange.300}"
+      },
+      "dot-2": {
+        "$type": "color",
+        "$value": "{orange.950}"
+      },
+      "dot-3": {
+        "$type": "color",
+        "$value": "{orange.900}"
+      },
+      "dot-4": {
+        "$type": "color",
+        "$value": "{orange.800}"
+      },
+      "dot-5": {
+        "$type": "color",
+        "$value": "{orange.700}"
+      },
+      "dot-6": {
+        "$type": "color",
+        "$value": "{orange.600}"
+      },
+      "dot-7": {
+        "$type": "color",
+        "$value": "{orange.500}"
+      },
+      "dot-8": {
+        "$type": "color",
+        "$value": "{orange.400}"
+      }
+    },
+    "apple": {
+      "$type": "color",
+      "$value": "{stone.100}"
+    }
+  },
+  "border": {
+    "default": {
+      "$type": "color",
+      "$value": "{stone.800}"
+    },
+    "subtle": {
+      "$type": "color",
+      "$value": "{stone.850}"
+    },
+    "strong": {
+      "$type": "color",
+      "$value": "{stone.700}"
+    },
+    "hover": {
+      "$type": "color",
+      "$value": "{stone.600}"
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{stone.850}"
+    },
+    "inverse": {
+      "$type": "color",
+      "$value": "{stone.300}"
+    },
+    "brand": {
+      "$type": "color",
+      "$value": "{orange.500}"
+    },
+    "focus": {
+      "$type": "color",
+      "$value": "{orange.400}"
+    },
+    "success": {
+      "$type": "color",
+      "$value": "{emerald.500}"
+    },
+    "error": {
+      "$type": "color",
+      "$value": "{red.500}"
+    },
+    "warning": {
+      "$type": "color",
+      "$value": "{amber.500}"
+    },
+    "info": {
+      "$type": "color",
+      "$value": "{blue.500}"
+    },
+    "error-subtle": {
+      "$type": "color",
+      "$value": "{red.800}"
+    },
+    "success-subtle": {
+      "$type": "color",
+      "$value": "{emerald.800}"
+    },
+    "error-subtle-hover": {
+      "$type": "color",
+      "$value": "{red.700}"
+    },
+    "success-subtle-hover": {
+      "$type": "color",
+      "$value": "{emerald.700}"
+    },
+    "error-muted": {
+      "$type": "color",
+      "$value": "{red.500-25}"
+    },
+    "warning-muted": {
+      "$type": "color",
+      "$value": "{amber.500-25}"
+    },
+    "info-muted": {
+      "$type": "color",
+      "$value": "{blue.500-25}"
+    },
+    "success-muted": {
+      "$type": "color",
+      "$value": "{emerald.500-25}"
+    },
+    "badge": {
+      "gray": {
+        "$type": "color",
+        "$value": "{white.10}"
+      },
+      "red": {
+        "$type": "color",
+        "$value": "{red.500-25}"
+      },
+      "yellow": {
+        "$type": "color",
+        "$value": "{amber.500-25}"
+      },
+      "green": {
+        "$type": "color",
+        "$value": "{emerald.500-25}"
+      },
+      "blue": {
+        "$type": "color",
+        "$value": "{blue.500-25}"
+      },
+      "pink": {
+        "$type": "color",
+        "$value": "{pink.500-25}"
+      }
+    }
+  },
+  "chart": {
+    "info": {
+      "$type": "color",
+      "$value": "{blue.400}"
+    },
+    "warning": {
+      "$type": "color",
+      "$value": "{amber.400}"
+    },
+    "success": {
+      "$type": "color",
+      "$value": "{emerald.400}"
+    },
+    "error": {
+      "$type": "color",
+      "$value": "{red.400}"
+    },
+    "neutral": {
+      "$type": "color",
+      "$value": "{stone.700}"
+    },
+    "brand-from": {
+      "$type": "color",
+      "$value": "{orange.300}"
+    },
+    "brand-to": {
+      "$type": "color",
+      "$value": "{orange.400}"
+    }
+  },
+  "file-section": {
+    "main": {
+      "$type": "color",
+      "$value": "{black.700}"
+    }
+  }
+}

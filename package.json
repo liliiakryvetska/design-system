@@ -1,0 +1,26 @@
+{
+  "name": "specsure-design-system",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./styles.css": "./src/styles/index.css",
+    "./button": "./src/components/button/button.js",
+    "./icons": "./src/icons/icons.js"
+  },
+  "scripts": {
+    "tokens": "node scripts/build-tokens.mjs",
+    "storybook": "npm run tokens && storybook dev -p 6006 --no-open",
+    "build": "npm run tokens && storybook build"
+  },
+  "dependencies": {
+    "@fontsource-variable/ibm-plex-sans": "^5.3.1"
+  },
+  "devDependencies": {
+    "@storybook/addon-a11y": "^11.1.0",
+    "@storybook/addon-docs": "^11.1.0",
+    "@storybook/html-vite": "^11.1.0",
+    "storybook": "^11.1.0",
+    "vite": "^8.4.5"
+  }
+}
