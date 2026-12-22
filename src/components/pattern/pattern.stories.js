@@ -1,3 +1,4 @@
+import { h } from '../../utils/dom.js'
 import { list, matrix } from '../../../.storybook/catalog.js'
 import { createDotPattern, createSquarePattern, patternColors } from './pattern.js'
 
@@ -14,4 +15,4 @@ export const Dots = {
 export const OwnData = {
   render: () => list({ 'rising activity': createDotPattern({ color: 'green', values: [1, 1, 2, 2, 3, 4, 5, 6] }) })
 }
-export const Squares = { render: () => createSquarePattern() }
+export const Squares = { render: () => h('div', 'catalog-scroll', {}, createSquarePattern()) }

@@ -19,7 +19,7 @@ export const createActionItem = ({
   disabled = false,
   onSelect
 } = {}) => {
-  const box = checkbox && createCheckboxInput({ checked, disabled, tabindex: -1, 'aria-hidden': 'true' })
+  const box = checkbox && createCheckboxInput({ checked, disabled, tabindex: -1, 'aria-hidden': 'true', inert: true })
   const item = h(
     'button',
     `ss-dropdown__item ss-dropdown__item--${type}${checkbox ? ' ss-dropdown__item--checkbox' : ''}`,
@@ -105,6 +105,7 @@ export const attachDropdown = (trigger, menu) => {
     document[open ? 'addEventListener' : 'removeEventListener']('mousedown', outside)
   }
 
+  if (control.matches('input')) control.setAttribute('role', 'combobox')
   control.setAttribute('aria-haspopup', 'menu')
   control.setAttribute('aria-controls', menu.id)
   toggle(false)

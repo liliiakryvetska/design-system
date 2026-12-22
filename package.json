@@ -5,8 +5,9 @@
   "type": "module",
   "exports": {
     "./styles.css": "./src/styles/index.css",
-    "./button": "./src/components/button/button.js",
-    "./icons": "./src/icons/icons.js"
+    "./tokens.css": "./src/styles/tokens.css",
+    "./icons": "./src/utils/dom.js",
+    "./*": "./src/components/*/*.js"
   },
   "scripts": {
     "tokens": "node scripts/build-tokens.mjs",

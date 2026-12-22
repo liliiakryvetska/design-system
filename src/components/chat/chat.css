@@ -354,7 +354,7 @@
   opacity: 1;
 }
 
-.ss-chat-item__more .ss-dropdown {
+.ss-chat-item__more > .ss-dropdown-anchor > .ss-dropdown {
   right: 0;
   left: auto;
 }

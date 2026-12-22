@@ -20,6 +20,7 @@ code {
 }
 
 .catalog-stack {
+  grid-template-columns: minmax(0, 1fr);
   display: grid;
   gap: var(--ss-spacing-8);
 }
@@ -86,6 +87,7 @@ code {
 }
 
 .catalog-item {
+  grid-template-columns: minmax(0, 1fr);
   display: grid;
   gap: var(--ss-spacing-2);
 }
@@ -97,6 +99,7 @@ code {
 }
 
 .catalog-width {
+  grid-template-columns: minmax(0, 1fr);
   display: grid;
   gap: var(--ss-spacing-4);
   width: 100%;

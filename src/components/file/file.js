@@ -22,7 +22,7 @@ export const createDropzone = ({
   const zone = h(
     'div',
     'ss-dropzone',
-    browse ? {} : { role: 'button', tabindex: 0, 'aria-label': title },
+    browse ? {} : { role: 'button', tabindex: 0 },
     svg(icon, 'ss-dropzone__icon'),
     h('p', 'ss-dropzone__title', {}, title),
     helper && h('p', 'ss-dropzone__helper', {}, helper),

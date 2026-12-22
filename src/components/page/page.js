@@ -64,7 +64,7 @@ export const createSidebar = ({ items = [], recent = [], recentTitle = 'Recent m
   h(
     'aside',
     'ss-sidebar',
-    {},
+    { 'aria-label': 'Sidebar' },
     h(
       'div',
       'ss-sidebar__top ss-scroll',
