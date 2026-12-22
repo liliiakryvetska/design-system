@@ -1,0 +1,180 @@
+.ss-dropdown {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  width: 248px;
+  max-width: 100%;
+  padding: calc(var(--ss-spacing-1) - var(--ss-spacing-px));
+  border: var(--ss-border-width-1) solid var(--ss-dropdown-menu-border);
+  border-radius: var(--ss-corner-radius-md);
+  background-color: var(--ss-dropdown-menu-bg);
+  box-shadow: var(--ss-shadow-md);
+  font-family: var(--ss-font-family);
+}
+
+.ss-dropdown--inputs {
+  width: 100%;
+  padding-top: var(--ss-spacing-1);
+  border-top: 0;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+
+.ss-dropdown__title {
+  margin: 0;
+  padding: var(--ss-spacing-2) var(--ss-spacing-3) var(--ss-spacing-1);
+  color: var(--ss-dropdown-title-text);
+  font-size: var(--ss-font-size-xs);
+  font-weight: var(--ss-font-weight-medium);
+  line-height: var(--ss-font-line-height-xs);
+}
+
+.ss-dropdown__item {
+  --item-text: var(--ss-dropdown-item-text);
+  --item-icon: var(--ss-dropdown-item-icon);
+  display: flex;
+  align-items: center;
+  gap: var(--ss-spacing-2);
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 40px;
+  margin: 0;
+  padding: var(--ss-spacing-2) var(--ss-spacing-3);
+  border: 0;
+  border-radius: var(--ss-corner-radius-md);
+  background-color: transparent;
+  color: var(--item-text);
+  font-family: inherit;
+  font-size: var(--ss-font-size-sm);
+  font-weight: var(--ss-font-weight-medium);
+  line-height: var(--ss-font-line-height-sm);
+  text-align: start;
+  cursor: pointer;
+  transition: background-color 120ms ease;
+}
+
+.ss-dropdown__icon {
+  flex: none;
+  width: var(--ss-icon-size-4);
+  height: var(--ss-icon-size-4);
+  color: var(--item-icon);
+}
+
+.ss-dropdown__content {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: var(--ss-spacing-2);
+  min-width: 0;
+}
+
+.ss-dropdown__text {
+  overflow: hidden;
+  min-width: 0;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ss-dropdown__item > .ss-checkbox {
+  pointer-events: none;
+}
+
+.ss-dropdown__item--menu .ss-dropdown__icon {
+  width: var(--ss-icon-size-3);
+  height: var(--ss-icon-size-3);
+}
+
+.ss-dropdown__item--menu .ss-dropdown__content {
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--ss-spacing-0-5);
+}
+
+.ss-dropdown__heading {
+  display: flex;
+  align-items: center;
+  gap: var(--ss-spacing-2);
+}
+
+.ss-dropdown__heading .ss-badge {
+  flex: none;
+}
+
+.ss-dropdown__subtitle {
+  overflow: hidden;
+  color: var(--ss-dropdown-item-subtitle);
+  font-size: var(--ss-font-size-xs);
+  font-weight: var(--ss-font-weight-regular);
+  line-height: var(--ss-font-line-height-xs);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ss-dropdown__item--destructive {
+  --item-text: var(--ss-dropdown-item-text-destructive);
+  --item-icon: var(--ss-dropdown-item-icon-destructive);
+}
+
+.ss-dropdown__item[aria-checked='true']:not(.ss-dropdown__item--checkbox),
+.ss-dropdown__item[aria-selected='true'] {
+  background-color: var(--ss-dropdown-item-bg-selected);
+}
+
+.ss-dropdown__item > .ss-dropdown__icon--check {
+  color: var(--ss-dropdown-item-icon-selected);
+}
+
+.ss-dropdown__item:is(:hover, [data-state='hovered']) {
+  background-color: var(--ss-dropdown-item-bg-hover);
+}
+
+.ss-dropdown__item:is(:active, [data-state='pressed']) {
+  background-color: var(--ss-dropdown-item-bg-pressed);
+}
+
+.ss-dropdown__item:is(:focus-visible, [data-state='focused']) {
+  z-index: 1;
+  outline: 2px solid transparent;
+  background-color: var(--ss-dropdown-menu-bg);
+  box-shadow: var(--ss-ring-focus);
+}
+
+.ss-dropdown__item:disabled {
+  --item-text: var(--ss-dropdown-item-text-disabled);
+  --item-icon: var(--ss-dropdown-item-icon-disabled);
+  background-color: transparent;
+  cursor: not-allowed;
+}
+
+.ss-dropdown__item:disabled :is(.ss-avatar, .ss-badge) {
+  opacity: 0.5;
+}
+
+.ss-dropdown__item:disabled .ss-dropdown__subtitle {
+  color: var(--ss-dropdown-item-text-disabled);
+}
+
+.ss-dropdown-anchor {
+  position: relative;
+  display: inline-block;
+}
+
+.ss-dropdown-anchor--inputs {
+  display: block;
+}
+
+.ss-dropdown-anchor > .ss-dropdown {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + var(--ss-spacing-1));
+  left: 0;
+  max-width: none;
+}
+
+.ss-dropdown-anchor > .ss-dropdown--inputs {
+  top: 100%;
+}
+
+.ss-dropdown-anchor > .ss-dropdown[hidden] {
+  display: none;
+}

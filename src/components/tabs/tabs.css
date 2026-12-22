@@ -1,0 +1,83 @@
+.ss-tabs {
+  position: relative;
+  display: inline-flex;
+  max-width: 100%;
+  overflow-x: auto;
+  box-shadow: inset 0 -1px 0 var(--ss-tabs-divider);
+  font-family: var(--ss-font-family);
+  scrollbar-width: none;
+}
+
+.ss-tab {
+  --tab-text: var(--ss-tabs-item-text);
+  --tab-indicator: transparent;
+  position: relative;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ss-spacing-2);
+  box-sizing: border-box;
+  height: 36px;
+  margin: 0;
+  padding: calc(var(--ss-spacing-1-5) - var(--ss-spacing-0-5)) calc(var(--ss-spacing-4) - var(--ss-spacing-0-5));
+  border: var(--ss-border-width-2) solid transparent;
+  border-radius: var(--ss-corner-radius-sm) var(--ss-corner-radius-sm) 0 0;
+  background-color: var(--ss-tabs-item-bg);
+  color: var(--tab-text);
+  font-family: inherit;
+  font-size: var(--ss-font-size-sm);
+  font-weight: var(--ss-font-weight-medium);
+  line-height: var(--ss-font-line-height-sm);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 120ms ease, color 120ms ease;
+}
+
+.ss-tab::after {
+  content: '';
+  position: absolute;
+  bottom: calc(-1 * var(--ss-spacing-0-5));
+  left: calc(-1 * var(--ss-spacing-0-5));
+  width: calc(100% + 4px);
+  height: 2px;
+  background-color: var(--tab-indicator);
+}
+
+.ss-tab:is(:hover, :active, [data-state='hovered'], [data-state='pressed']) {
+  --tab-text: var(--ss-tabs-item-text-hover);
+  --tab-indicator: var(--ss-tabs-indicator-hover);
+  background-color: var(--ss-tabs-item-bg-hover);
+}
+
+.ss-tab:is(:active, [data-state='pressed']) {
+  background-color: var(--ss-tabs-item-bg-pressed);
+}
+
+.ss-tab.ss-tab[aria-selected='true'] {
+  --tab-text: var(--ss-tabs-item-text-active);
+  --tab-indicator: var(--ss-tabs-indicator-active);
+}
+
+.ss-tab:is(:focus-visible, [data-state='focused']) {
+  outline: none;
+  border-color: var(--ss-tabs-item-border-focus);
+}
+
+.ss-tab.ss-tab.ss-tab:disabled {
+  --tab-text: var(--ss-tabs-item-text-disabled);
+  background-color: var(--ss-tabs-item-bg);
+  cursor: not-allowed;
+}
+
+.ss-tab.ss-tab.ss-tab:disabled:not([aria-selected='true']) {
+  --tab-indicator: transparent;
+}
+
+.ss-tab.ss-tab.ss-tab[aria-selected='true']:disabled {
+  --tab-indicator: var(--ss-tabs-indicator-disabled);
+}
+
+.ss-tab:disabled .ss-badge {
+  opacity: 0.5;
+}

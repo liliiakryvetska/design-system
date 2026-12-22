@@ -10,5 +10,17 @@
 @import '../components/radio/radio.css';
 @import '../components/toggle/toggle.css';
 @import '../components/input/input.css';
+@import '../components/accordion/accordion.css';
+@import '../components/alert/alert.css';
+@import '../components/breadcrumbs/breadcrumbs.css';
+@import '../components/date-picker/date-picker.css';
+@import '../components/dropdown/dropdown.css';
+@import '../components/empty-state/empty-state.css';
+@import '../components/info-line/info-line.css';
 @import '../components/logo/logo.css';
+@import '../components/modal/modal.css';
 @import '../components/scroll/scroll.css';
+@import '../components/segment-buttons/segment-buttons.css';
+@import '../components/stepper/stepper.css';
+@import '../components/table/table.css';
+@import '../components/tabs/tabs.css';

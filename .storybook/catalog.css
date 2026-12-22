@@ -4,7 +4,7 @@ body {
   font-family: var(--ss-font-family);
 }
 
-h2,
+h2:not([class]),
 .catalog-matrix caption {
   margin: 0;
   padding-block: var(--ss-spacing-4) var(--ss-spacing-2);
@@ -115,4 +115,10 @@ code {
 
 .catalog-field {
   width: 280px;
+}
+
+.catalog-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ss-spacing-3);
 }

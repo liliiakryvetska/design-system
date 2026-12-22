@@ -1,0 +1,78 @@
+.ss-segments {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ss-spacing-1);
+  max-width: 100%;
+  border-radius: var(--ss-corner-radius-md);
+  font-family: var(--ss-font-family);
+}
+
+.ss-segments__item {
+  --segment-bg: var(--ss-segment-item-bg);
+  --segment-text: var(--ss-segment-item-text);
+  --segment-icon: var(--ss-segment-item-icon);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ss-spacing-1);
+  box-sizing: border-box;
+  height: 28px;
+  margin: 0;
+  padding: calc(var(--ss-spacing-0-5) - var(--ss-spacing-0-5)) calc(var(--ss-spacing-2) - var(--ss-spacing-0-5));
+  border: var(--ss-border-width-2) solid transparent;
+  border-radius: var(--ss-corner-radius-sm);
+  background-color: var(--segment-bg);
+  background-clip: border-box;
+  color: var(--segment-text);
+  font-family: inherit;
+  font-size: var(--ss-font-size-sm);
+  font-weight: var(--ss-font-weight-medium);
+  line-height: var(--ss-font-line-height-sm);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 120ms ease, color 120ms ease;
+}
+
+.ss-segments__icon {
+  flex: none;
+  width: var(--ss-icon-size-4);
+  height: var(--ss-icon-size-4);
+  color: var(--segment-icon);
+}
+
+.ss-segments__item:is(:hover, :active, [data-state='hovered'], [data-state='pressed']) {
+  --segment-bg: var(--ss-segment-item-bg-hover);
+  --segment-text: var(--ss-segment-item-text-hover);
+  --segment-icon: var(--ss-segment-item-icon-hover);
+}
+
+.ss-segments__item:is(:active, [data-state='pressed']) {
+  --segment-bg: var(--ss-segment-item-bg-pressed);
+}
+
+.ss-segments__item.ss-segments__item[aria-checked='true'] {
+  --segment-bg: var(--ss-segment-item-bg-selected);
+  --segment-text: var(--ss-segment-item-text-selected);
+  --segment-icon: var(--ss-segment-item-icon-selected);
+  box-shadow: var(--ss-shadow-xs);
+}
+
+.ss-segments__item:is(:focus-visible, [data-state='focused']) {
+  outline: none;
+  border-color: var(--ss-segment-item-border-focus);
+}
+
+.ss-segments__item.ss-segments__item.ss-segments__item:disabled {
+  --segment-text: var(--ss-segment-item-text-disabled);
+  --segment-icon: var(--ss-segment-item-icon-disabled);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.ss-segments__item:disabled:not([aria-checked='true']) {
+  --segment-bg: var(--ss-segment-item-bg);
+}
+
+.ss-segments__item:disabled .ss-badge {
+  opacity: 0.5;
+}
