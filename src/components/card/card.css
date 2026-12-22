@@ -1,0 +1,216 @@
+.ss-card {
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  border: var(--ss-border-width-1) solid var(--ss-border-default);
+  border-radius: var(--ss-corner-radius-lg);
+  background-color: var(--ss-surface-default-base);
+  font-family: var(--ss-font-family);
+}
+
+.ss-card__header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ss-spacing-0-5);
+  padding: var(--ss-spacing-4) var(--ss-spacing-5) 0;
+}
+
+.ss-card__title-row {
+  display: flex;
+  align-items: center;
+  gap: var(--ss-spacing-3);
+}
+
+.ss-card__title {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  color: var(--ss-text-primary);
+  font-size: var(--ss-font-size-base);
+  font-weight: var(--ss-font-weight-semibold);
+  line-height: var(--ss-font-line-height-base);
+  overflow-wrap: anywhere;
+}
+
+.ss-card__description {
+  margin: 0;
+  color: var(--ss-text-secondary);
+  font-size: var(--ss-font-size-sm);
+  font-weight: var(--ss-font-weight-regular);
+  line-height: var(--ss-font-line-height-sm);
+}
+
+.ss-card__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ss-spacing-4);
+  padding: var(--ss-spacing-4) var(--ss-spacing-5) var(--ss-spacing-5);
+}
+
+.ss-card--flush {
+  overflow: hidden;
+}
+
+.ss-card--flush .ss-card__header {
+  padding-bottom: var(--ss-spacing-4);
+}
+
+.ss-card--flush .ss-card__content {
+  gap: 0;
+  padding: 0;
+}
+
+.ss-card--flush .ss-card__content > :last-child {
+  border-bottom: 0;
+}
+
+.ss-kpi-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ss-spacing-3);
+  padding: var(--ss-spacing-4);
+}
+
+.ss-kpi-card__header {
+  display: flex;
+  align-items: center;
+  gap: var(--ss-spacing-2);
+}
+
+.ss-kpi-card__title {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  color: var(--ss-text-secondary);
+  font-size: var(--ss-font-size-sm);
+  font-weight: var(--ss-font-weight-medium);
+  line-height: var(--ss-font-line-height-sm);
+}
+
+.ss-kpi-card__icon {
+  flex: none;
+  width: var(--ss-icon-size-4);
+  height: var(--ss-icon-size-4);
+  color: var(--ss-icon-tertiary);
+}
+
+.ss-kpi-card__body {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--ss-spacing-4);
+}
+
+.ss-kpi-card__value {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  color: var(--ss-text-primary);
+  font-size: var(--ss-font-size-3xl);
+  font-weight: var(--ss-font-weight-semibold);
+  line-height: var(--ss-font-line-height-3xl);
+}
+
+.ss-stat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--ss-spacing-1);
+  padding: var(--ss-spacing-4);
+}
+
+.ss-stat-card__title {
+  margin: 0;
+  color: var(--ss-text-secondary);
+  font-size: var(--ss-font-size-sm);
+  font-weight: var(--ss-font-weight-regular);
+  line-height: var(--ss-font-line-height-sm);
+}
+
+.ss-stat-card__row {
+  display: flex;
+  align-items: center;
+  gap: var(--ss-spacing-2);
+}
+
+.ss-stat-card__value {
+  margin: 0;
+  color: var(--ss-text-primary);
+  font-size: var(--ss-font-size-xl);
+  font-weight: var(--ss-font-weight-semibold);
+  line-height: var(--ss-font-line-height-xl);
+}
+
+.ss-communication {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--ss-spacing-3);
+  padding: var(--ss-spacing-4);
+}
+
+.ss-communication .ss-mascot {
+  flex: none;
+}
+
+.ss-communication__text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--ss-spacing-1);
+  min-width: 0;
+}
+
+.ss-communication__title {
+  margin: 0;
+  color: var(--ss-text-primary);
+  font-size: var(--ss-font-size-sm);
+  font-weight: var(--ss-font-weight-semibold);
+  line-height: var(--ss-font-line-height-sm);
+}
+
+.ss-communication__description {
+  margin: 0;
+  color: var(--ss-text-secondary);
+  font-size: var(--ss-font-size-sm);
+  font-weight: var(--ss-font-weight-regular);
+  line-height: var(--ss-font-line-height-sm);
+}
+
+.ss-cover-link {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+:is(.ss-chat-item__title, .ss-material-card__name) > .ss-cover-link {
+  display: block;
+  overflow: hidden;
+  max-width: 100%;
+  text-overflow: ellipsis;
+}
+
+.ss-cover-link::after {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--ss-corner-radius-md);
+  content: '';
+}
+
+.ss-kpi-card .ss-cover-link::after {
+  border-radius: var(--ss-corner-radius-lg);
+}
+
+.ss-cover-link:focus-visible {
+  outline: none;
+}
+
+.ss-cover-link:focus-visible::after {
+  outline: 2px solid transparent;
+  box-shadow: var(--ss-ring-focus);
+}

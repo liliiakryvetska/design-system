@@ -1,0 +1,92 @@
+.ss-notification {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--ss-spacing-3);
+  box-sizing: border-box;
+  width: 100%;
+  padding: var(--ss-spacing-4) var(--ss-spacing-5);
+  border-bottom: var(--ss-border-width-1) solid var(--ss-border-default);
+  background-color: var(--ss-surface-default-base);
+  font-family: var(--ss-font-family);
+  transition: background-color 120ms ease;
+}
+
+.ss-notification:is(:hover, [data-state='hovered']) {
+  background-color: var(--ss-surface-default-hover);
+}
+
+.ss-notification__frame {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--ss-corner-radius-full);
+  background-color: var(--ss-surface-error-subtle);
+  color: var(--ss-icon-error);
+}
+
+.ss-notification__frame svg {
+  width: var(--ss-icon-size-3);
+  height: var(--ss-icon-size-3);
+}
+
+.ss-notification--warning .ss-notification__frame {
+  background-color: var(--ss-surface-warning-subtle);
+  color: var(--ss-icon-warning);
+}
+
+.ss-notification--info .ss-notification__frame {
+  background-color: var(--ss-surface-info-subtle);
+  color: var(--ss-icon-info);
+}
+
+.ss-notification__text {
+  display: flex;
+  flex: 1 1 200px;
+  flex-direction: column;
+  gap: var(--ss-spacing-1);
+  min-width: 0;
+}
+
+.ss-notification__title {
+  margin: 0;
+  color: var(--ss-text-primary);
+  font-size: var(--ss-font-size-sm);
+  font-weight: var(--ss-font-weight-medium);
+  line-height: var(--ss-font-line-height-sm);
+}
+
+.ss-notification__description {
+  margin: 0;
+  color: var(--ss-text-secondary);
+  font-size: var(--ss-font-size-sm);
+  font-weight: var(--ss-font-weight-regular);
+  line-height: var(--ss-font-line-height-sm);
+}
+
+.ss-notification__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ss-spacing-2);
+  padding-top: var(--ss-spacing-1);
+}
+
+.ss-notification__time {
+  color: var(--ss-text-tertiary);
+  font-size: var(--ss-font-size-xs);
+  font-weight: var(--ss-font-weight-regular);
+  line-height: var(--ss-font-line-height-xs);
+}
+
+.ss-notification__actions {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: var(--ss-spacing-3);
+}

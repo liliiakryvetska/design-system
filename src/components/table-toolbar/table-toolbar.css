@@ -1,0 +1,57 @@
+.ss-table-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ss-spacing-3);
+  width: 100%;
+  font-family: var(--ss-font-family);
+}
+
+.ss-table-toolbar__title {
+  flex: 1;
+  overflow: hidden;
+  min-width: 120px;
+  margin: 0;
+  color: var(--ss-text-primary);
+  font-size: var(--ss-font-size-base);
+  font-weight: var(--ss-font-weight-semibold);
+  line-height: var(--ss-font-line-height-base);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ss-table-toolbar__controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ss-spacing-2);
+  max-width: 100%;
+}
+
+.ss-table-toolbar__controls > .ss-field {
+  width: 280px;
+  max-width: 100%;
+}
+
+.ss-applied-filters {
+  display: flex;
+  align-items: center;
+  gap: var(--ss-spacing-2);
+  box-sizing: border-box;
+  width: 100%;
+  border-block: 1px solid var(--ss-border-subtle);
+  font-family: var(--ss-font-family);
+}
+
+.ss-applied-filters[hidden] {
+  display: none;
+}
+
+.ss-applied-filters__list {
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ss-spacing-2);
+  min-width: 0;
+}

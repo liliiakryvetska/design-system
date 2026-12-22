@@ -1,0 +1,31 @@
+.ss-spinner {
+  position: relative;
+  display: inline-block;
+  flex: none;
+  width: var(--ss-icon-size-4);
+  height: var(--ss-icon-size-4);
+  animation: ss-spinner-turn 800ms steps(8) infinite;
+}
+
+.ss-spinner__dot {
+  position: absolute;
+  top: calc(50% - 10%);
+  left: calc(50% - 10%);
+  width: 20%;
+  height: 20%;
+  border-radius: 50%;
+  background-color: var(--dot);
+  transform: rotate(var(--angle)) translateY(-187.5%) rotate(calc(-1 * var(--angle)));
+}
+
+@keyframes ss-spinner-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ss-spinner {
+    animation-duration: 3s;
+  }
+}
